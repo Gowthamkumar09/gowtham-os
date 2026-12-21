@@ -4,7 +4,7 @@
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
-23 projects as glowing worlds in one living ecosystem.
+27 projects as glowing worlds in one living ecosystem.
 Drag for a full 360° view. Click any world to explore it.
 Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see what it does.
 
@@ -31,7 +31,7 @@ ApplyPilot, Opportunity Lab — are the larger worlds. The rest complete the eco
 | Click a project | Camera flies to it, dossier opens: purpose, flow, stack, links |
 | Click VYNTRIX | All 25 agents appear, rotating around it on orbit rings |
 | Click an agent | Panel explains that agent's job in plain language |
-| Directory | Search and filter all 23 projects |
+| Directory | Search and filter all 27 projects |
 | Guided tour | Automatic flight through the principal works |
 
 ## Project structure
@@ -141,3 +141,28 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 <div align="center">
 <sub>ECOSYSTEM ONLINE · Built by Gowtham Kumar · Autonomous systems, shipped daily.</sub>
 </div>
+
+## All repositories (auto-synced daily)
+
+<!-- REPOS:START -->
+| Repo | Language | Stars | Updated |
+|---|---|---:|---|
+| [laptop-control-and-tracking-system](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Python | 3 | 2026-12-19 |
+| [Nexora-control-with-ai-bot](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Python | 3 | 2026-12-18 |
+| [opportunity-lab](https://github.com/Gowthamkumar09/opportunity-lab) | HTML | 0 | 2026-10-18 |
+| [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed) | HTML | 0 | 2026-10-21 |
+| [ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot) | Python | 3 | 2026-12-18 |
+| [resume-agent](https://github.com/Gowthamkumar09/resume-agent) | Python | 3 | 2026-12-18 |
+| [Bug_Bot](https://github.com/Gowthamkumar09/Bug_Bot) | Python | 0 | 2026-12-17 |
+| [nexus-multi-agent-cli](https://github.com/Gowthamkumar09/nexus-multi-agent-cli) | JavaScript | 0 | 2026-12-18 |
+| [spark-http-mesh](https://github.com/Gowthamkumar09/spark-http-mesh) | JavaScript | 0 | 2026-12-18 |
+| [repoforge](https://github.com/Gowthamkumar09/repoforge) | JavaScript | 1 | 2026-12-19 |
+| [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | 0 | 2026-12-18 |
+| [ai-resume-architect](https://github.com/Gowthamkumar09/ai-resume-architect) | JavaScript | 0 | 2026-12-19 |
+| [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | 1 | 2026-12-20 |
+| [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | 0 | 2026-12-19 |
+| [accelerating-video-world-models-edge-darc](https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc) | Python | 0 | 2026-12-20 |
+| [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | 0 | 2026-12-20 |
+| [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | 0 | 2026-12-21 |
+| [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | — | 0 | 2026-12-21 |
+<!-- REPOS:END -->
