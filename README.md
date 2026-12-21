@@ -161,8 +161,9 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 | [ai-resume-architect](https://github.com/Gowthamkumar09/ai-resume-architect) | JavaScript | 0 | 2026-12-19 |
 | [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | 1 | 2026-12-20 |
 | [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | 0 | 2026-12-19 |
+| [COLLEGE_COMPLAINTS_BOX](https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX) | JavaScript | 0 | 2026-12-20 |
 | [accelerating-video-world-models-edge-darc](https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc) | Python | 0 | 2026-12-20 |
 | [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | 0 | 2026-12-20 |
 | [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | 0 | 2026-12-21 |
-| [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | — | 0 | 2026-12-21 |
+| [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | Java | 0 | 2026-12-21 |
 <!-- REPOS:END -->
