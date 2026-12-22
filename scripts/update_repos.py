@@ -2,7 +2,8 @@
 """Auto-sync GOWTHAM.OS with live GitHub repos.
 
 Fetches public repos for USER, appends any new non-archived repo as a new
-world in index.html REPOS (curated entries untouched), refreshes
+world in index.html REPOS, prunes worlds whose repo is archived, excluded
+or deleted (curated entries for active repos untouched), refreshes
 stars/forks/updated, updates SNAPSHOT_DATE and the README repo table
 between <!-- REPOS:START --> / <!-- REPOS:END --> markers.
 Uses GITHUB_TOKEN if set (Actions provides one). --fixture FILE for tests.
@@ -47,10 +48,34 @@ def entry(r):
                 js((r.get("updated_at") or "")[:10]), js(r.get("topics") or []),
                 js(r["html_url"]), js(r.get("homepage") or None)))
 
+def prune(html, keep):
+    """Remove REPOS entries not in keep (archived/excluded/deleted repos)."""
+    i = html.index("var REPOS = [")
+    j = html.index("\n];", i)
+    seg = html[i:j]
+    head, _, body = seg.partition("[\n")
+    parts = re.split(r'(?m)(?=^ \{name:")', body)
+    kept, removed = [], []
+    for part in parts:
+        m = re.match(r' \{name:"([^"]+)"', part)
+        if not m:
+            kept.append(part)
+        elif m.group(1) in keep:
+            kept.append(part)
+        else:
+            removed.append(m.group(1))
+    body = "".join(kept).rstrip()
+    body = re.sub(r",\s*$", "", body)
+    # normalise separators between surviving entries
+    body = re.sub(r"\}\s*\n(?= \{name:)", "},\n", body)
+    return html[:i] + head + "[\n" + body + html[j:], removed
+
 def main():
     repos = [r for r in fetch() if not r.get("private") and r["name"] not in EXCLUDE]
     html_path, readme_path = ROOT / "index.html", ROOT / "README.md"
     html = html_path.read_text()
+    keep = {r["name"] for r in repos if not r.get("archived")}
+    html, removed = prune(html, keep)
     existing = set(re.findall(r'\{name:"([^"]+)"', html.split("var HEROES")[0]))
     new = [r for r in repos if r["name"] not in existing and not r.get("archived")]
     if new:
@@ -76,7 +101,7 @@ def main():
     readme = re.sub(r"\d+ projects as glowing worlds", f"{count} projects as glowing worlds", readme)
     readme = re.sub(r"all \d+ projects", f"all {count} projects", readme)
     readme_path.write_text(readme)
-    print(f"repos={len(repos)} worlds={count} added={[r['name'] for r in new]}")
+    print(f"repos={len(repos)} worlds={count} added={[r['name'] for r in new]} removed={removed}")
 
 if __name__ == "__main__":
     main()

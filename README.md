@@ -4,7 +4,7 @@
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
-27 projects as glowing worlds in one living ecosystem.
+14 projects as glowing worlds in one living ecosystem.
 Drag for a full 360° view. Click any world to explore it.
 Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see what it does.
 
@@ -21,8 +21,12 @@ Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see
 Most portfolios are a list. This one is a place.
 
 Every project is a glowing wireframe planet floating in dark space, connected
-by light threads to a bright core. Principal works — VYNTRIX, Nexora, RepoForge,
+by light threads to a bright core. Principal works — VYNTRIX, CampusMuleGuard, Nexora, RepoForge,
 ApplyPilot, Opportunity Lab — are the larger worlds. The rest complete the ecosystem.
+
+Old versions are archived and labelled, generated apps show whether VYNTRIX or
+RepoForge made them, and this ecosystem auto-syncs daily at 07:00 IST:
+new active repos become new worlds, archived repos leave the ecosystem.
 
 | Feature | What happens |
 |---|---|
@@ -31,17 +35,19 @@ ApplyPilot, Opportunity Lab — are the larger worlds. The rest complete the eco
 | Click a project | Camera flies to it, dossier opens: purpose, flow, stack, links |
 | Click VYNTRIX | All 25 agents appear, rotating around it on orbit rings |
 | Click an agent | Panel explains that agent's job in plain language |
-| Directory | Search and filter all 27 projects |
+| Directory | Search and filter all 14 projects |
 | Guided tour | Automatic flight through the principal works |
 
 ## Project structure
 
 ```text
 gowtham-os/
-├── index.html   Complete portfolio in one self-contained file (Three.js inlined)
-├── assets/      Static assets
-├── README.md    This guide
-└── LICENSE      MIT License
+├── index.html            Complete portfolio in one self-contained file (Three.js inlined)
+├── assets/               Static assets
+├── scripts/update_repos.py  Daily auto-sync from the GitHub API
+├── .github/workflows/    Scheduled sync (07:00 IST daily)
+├── README.md             This guide
+└── LICENSE               MIT License
 ```
 
 No build step. No dependencies to install. Open `index.html` and it runs.
@@ -52,8 +58,10 @@ No build step. No dependencies to install. Open `index.html` and it runs.
 
 1. Click **[Use this template](https://github.com/Gowthamkumar09/gowtham-os/generate)** → **Create a new repository**
 2. Name it anything, keep it **Public**, create it
-3. Open `index.html` and replace the project data — names, descriptions,
-   stacks, stars, links — with your own repositories
+3. Open `scripts/update_repos.py`, set `USER` to your GitHub username, and
+   replace the curated project data in `index.html` — names, descriptions,
+   stacks, links — with your own principal works. New active repos are then
+   added automatically by the daily sync; archived repos are removed.
 4. Go to **Settings → Pages** → Source: **Deploy from a branch** →
    Branch: `main`, folder: `/ (root)` → **Save**
 5. Wait about a minute. Your site is live at
@@ -84,8 +92,9 @@ The recipe, if you want to understand every layer:
 5. **Interaction** — Click a project: camera flies to it, dossier opens.
    VYNTRIX is special: its 25 agents orbit it as moons, colour-coded
    Think / Build / Verify / Ship; clicking an agent explains its role.
-6. **Data** — Project data is baked into the page as a labelled snapshot
-   (20 Dec 2026). For live data, fetch the GitHub API in your own build.
+6. **Data** — Curated project dossiers are baked into the page; a GitHub
+   Actions sync (`scripts/update_repos.py`, daily 07:00 IST) adds new active
+   repos as worlds, prunes archived ones, and refreshes stars and dates.
 7. **Ship** — One self-contained `index.html` on GitHub Pages.
 
 ## Show it on your GitHub profile
@@ -130,7 +139,7 @@ Anyone can then click **Use this template** and create their own ecosystem.
 
 ## Technology
 
-Three.js · Vanilla JavaScript · HTML/CSS · GitHub Pages
+Three.js · Vanilla JavaScript · HTML/CSS · Python · GitHub Actions · GitHub Pages
 
 ## License
 
@@ -147,23 +156,18 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 <!-- REPOS:START -->
 | Repo | Language | Stars | Updated |
 |---|---|---:|---|
-| [laptop-control-and-tracking-system](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Python | 3 | 2026-12-19 |
 | [Nexora-control-with-ai-bot](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Python | 3 | 2026-12-18 |
 | [opportunity-lab](https://github.com/Gowthamkumar09/opportunity-lab) | HTML | 0 | 2026-10-18 |
-| [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed) | HTML | 0 | 2026-10-21 |
 | [ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot) | Python | 3 | 2026-12-18 |
-| [resume-agent](https://github.com/Gowthamkumar09/resume-agent) | Python | 3 | 2026-12-18 |
 | [Bug_Bot](https://github.com/Gowthamkumar09/Bug_Bot) | Python | 0 | 2026-12-17 |
-| [nexus-multi-agent-cli](https://github.com/Gowthamkumar09/nexus-multi-agent-cli) | JavaScript | 0 | 2026-12-18 |
 | [spark-http-mesh](https://github.com/Gowthamkumar09/spark-http-mesh) | JavaScript | 0 | 2026-12-18 |
 | [repoforge](https://github.com/Gowthamkumar09/repoforge) | JavaScript | 1 | 2026-12-19 |
 | [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | 0 | 2026-12-18 |
-| [ai-resume-architect](https://github.com/Gowthamkumar09/ai-resume-architect) | JavaScript | 0 | 2026-12-19 |
 | [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | 1 | 2026-12-20 |
 | [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | 0 | 2026-12-19 |
-| [COLLEGE_COMPLAINTS_BOX](https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX) | JavaScript | 0 | 2026-12-20 |
-| [accelerating-video-world-models-edge-darc](https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc) | Python | 0 | 2026-12-20 |
 | [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | 0 | 2026-12-20 |
 | [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | 0 | 2026-12-21 |
 | [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | Java | 0 | 2026-12-21 |
+| [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk) | Python | 0 | 2026-12-21 |
+| [solo-self-supervised-onpolicy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl) | Python | 0 | 2026-12-21 |
 <!-- REPOS:END -->

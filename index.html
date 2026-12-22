@@ -504,7 +504,7 @@ window.addEventListener("error",function(e){
   var el=$("err"); el.style.display="block";
   el.textContent="The ecosystem jammed: "+(e.message||"unknown error")+" — the Directory still lists every project.";
 });
-var SNAPSHOT_DATE = "21 DEC 2026";
+var SNAPSHOT_DATE = "22 DEC 2026";
 var REPOS = [
  {name:"VYNTRIX",display:"VYNTRIX",hero:"flagship",role:"the flagship world",
   desc:"An autonomous AI software-engineering organisation: 25 specialist agents discover problems, generate code, test it, and ship verified commits every day — a self-improving multi-agent ecosystem with a live control centre.",
@@ -540,42 +540,14 @@ var REPOS = [
   url:"https://github.com/Gowthamkumar09/opportunity-lab",home:"https://gowthamkumar09.github.io/opportunity-lab/"},
 
  /* ---- the archive: every remaining public repository ---- */
- {name:"ai-resume-architect",display:"ai-resume-architect",role:"orbiting world",
-  desc:"An AI resume builder with ATS job-readiness scoring, generated and published by RepoForge.",
-  feats:[],stack:["JavaScript","CSS","HTML"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/ai-resume-architect",home:null},
  {name:"expense-pulse-manager",display:"expense-pulse-manager",role:"orbiting world",
   desc:"An AI expense-management web app with anomaly detection and budget-category analytics.",
   feats:[],stack:["JavaScript","CSS","HTML"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-18",topics:[],
   url:"https://github.com/Gowthamkumar09/expense-pulse-manager",home:null},
- {name:"resume-agent",display:"resume-agent",role:"orbiting world",
-  desc:"A CrewAI multi-agent system that scores and rewrites a resume, finds five matching jobs, then prepares a full application kit — tailored resume, cover letter and interview prep.",
-  feats:["Resume Advisor scores, Resume Writer rewrites without inventing facts","Job Researcher finds 5 recent matching jobs via web search","Tailor, Cover Letter Writer and Interview Coach produce the kit"],
-  stack:["Python","CrewAI","Gemini API","Serper API","Jupyter"],lang:"Python",stars:3,forks:0,updated:"2026-12-18",topics:[],
-  url:"https://github.com/Gowthamkumar09/resume-agent",home:null},
- {name:"laptop-control-and-tracking-system",display:"laptop-control-and-tracking-system",role:"orbiting world",
-  desc:"A Python/Flask remote laptop management system: live screen viewing, screenshot capture, system monitoring and power control from a smartphone, tunnelled through ngrok.",
-  feats:["Secure authentication and live screen streaming","Screenshot capture and CPU / RAM / battery monitoring","Remote shutdown, restart, sleep, hibernate, lock and logout"],
-  stack:["Python","Flask","OpenCV","PyAutoGUI","Psutil","Ngrok"],lang:"Python",stars:3,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/laptop-control-and-tracking-system",home:null},
- {name:"opportunity-lab-itch-feed",display:"opportunity-lab-itch-feed",role:"orbiting world",
-  desc:"A concept demo: a live feed of founder problems ('itches') visualised on a 3D night-time Earth globe. Sample data only, clearly labelled.",
-  feats:["Three.js globe that follows the mouse, gold city dots, problem arcs","Demo itch feed with source filters","Animated counters, responsive layout, reduced-motion support"],
-  stack:["HTML","CSS","JavaScript","Three.js"],lang:"HTML",stars:0,forks:0,updated:"2026-10-21",topics:[],
-  url:"https://github.com/Gowthamkumar09/opportunity-lab-itch-feed",home:null},
- {name:"COLLEGE_COMPLAINTS_BOX",display:"COLLEGE_COMPLAINTS_BOX",role:"orbiting world",fork:true,
-  desc:"A full-stack college complaint management system (forked): students report and track campus issues through a status lifecycle; admins route tickets to departments and view analytics.",
-  feats:["13 complaint categories with priority, location and attachments","Admin dashboard with filtering, routing and analytics","Resolution confirmation, reopening and 1–5 star feedback"],
-  stack:["Node.js","Express","React 18","Vite","SQLite","PostgreSQL","JWT"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-20",topics:[],
-  url:"https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX",home:null},
  {name:"nexus-multi-agent-watch",display:"nexus-multi-agent-watch",role:"orbiting world",
   desc:"A multi-agent memory compactor built with TypeScript, Node.js and JSON Schema for rapid experimentation.",
   feats:[],stack:["TypeScript","Node.js","JSON Schema"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
   url:"https://github.com/Gowthamkumar09/nexus-multi-agent-watch",home:null},
- {name:"nexus-multi-agent-cli",display:"nexus-multi-agent-cli",role:"orbiting world",
-  desc:"A multi-agent memory compactor CLI built with TypeScript, Node.js and JSON Schema for rapid experimentation.",
-  feats:[],stack:["TypeScript","Node.js","JSON Schema"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-18",topics:[],
-  url:"https://github.com/Gowthamkumar09/nexus-multi-agent-cli",home:null},
  {name:"spark-http-mesh",display:"spark-http-mesh",role:"orbiting world",
   desc:"An HTTP trace replay CLI built with Node.js and an ANSI terminal UI for rapid experimentation.",
   feats:[],stack:["Node.js","CLI","ANSI UI"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-18",topics:[],
@@ -584,43 +556,6 @@ var REPOS = [
   desc:"A Python bot experiment.",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-17",topics:[],
   url:"https://github.com/Gowthamkumar09/Bug_Bot",home:null},
- {name:"VYNTRIX-Research-Agent",display:"VYNTRIX · Research Agent",role:"archived moon",archived:true,
-  desc:"Autonomous technical research agent with SSRF-guarded web extraction and evidence synthesis. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Research-Agent",home:null},
- {name:"VYNTRIX-Software-Architect",display:"VYNTRIX · Software Architect",role:"archived moon",archived:true,
-  desc:"Analyses repository module graphs, enforces clean layer boundaries and generates architecture blueprints. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Software-Architect",home:null},
- {name:"VYNTRIX-Frontend-Agent",display:"VYNTRIX · Frontend Agent",role:"archived moon",archived:true,
-  desc:"Audits HTML/JSX views for responsive viewport metadata, accessibility semantics and interactive hygiene. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Frontend-Agent",home:null},
- {name:"VYNTRIX-Backend-Agent",display:"VYNTRIX · Backend Agent",role:"archived moon",archived:true,
-  desc:"Validates HTTP API route definitions and health endpoints, generates structured backend scaffolds. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Backend-Agent",home:null},
- {name:"VYNTRIX-Database-Agent",display:"VYNTRIX · Database Agent",role:"archived moon",archived:true,
-  desc:"Inspects SQLite databases and SQL migrations for WAL mode, foreign-key integrity and indexed lookup hygiene. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js","SQLite"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Database-Agent",home:null},
- {name:"VYNTRIX-Testing-Agent",display:"VYNTRIX · Testing Agent",role:"archived moon",archived:true,
-  desc:"Discovers and runs Node.js test suites in isolated subprocesses and reports exact pass/fail metrics. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Testing-Agent",home:null},
- {name:"VYNTRIX-Debugging-Agent",display:"VYNTRIX · Debugging Agent",role:"archived moon",archived:true,
-  desc:"Runs JavaScript syntax verification, parses error stack traces and guards patch verification. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Debugging-Agent",home:null},
- {name:"VYNTRIX-Documentation-Agent",display:"VYNTRIX · Documentation Agent",role:"archived moon",archived:true,
-  desc:"Audits Markdown documentation quality, computes README completeness scores and checks local file links. Consolidated into the VYNTRIX monorepo and archived.",
-  feats:[],stack:["JavaScript (ESM)","Node.js"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Documentation-Agent",home:null},
- {name:"accelerating-video-world-models-edge-darc",display:"ACCELERATING VIDEO WORLD MODELS EDGE DARC",role:"new world",
-  desc:"Python library exposing the Defect‑Adaptive Reanchoring Controller (DARC) to speed up video world‑model inference on edge devices. — Built autonomously by VYNTRIX",
-  feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-20",
-  topics:["developer-tool", "python", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc",home:null},
  {name:"darc-edge-video-accelerator",display:"DARC EDGE VIDEO ACCELERATOR",role:"new world",
   desc:"Python library implementing Defect‑Adaptive Reanchoring Controller for video world models on edge devices. — Built autonomously by VYNTRIX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-20",
@@ -631,11 +566,22 @@ var REPOS = [
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-21",
   topics:[],
   url:"https://github.com/Gowthamkumar09/spaced-recall-academy",home:null},
- {name:"CampusMuleGuard",display:"CAMPUSMULEGUARD",role:"new world",
-  desc:"A new world in the ecosystem — freshly shipped, details landing soon.",
-  feats:[],stack:["Code"],lang:"Code",stars:0,forks:0,updated:"2026-12-21",
+ {name:"CampusMuleGuard",display:"CAMPUSMULEGUARD",hero:"guardian",role:"the guardian world",
+  desc:"A multi-agent money-mule detector: it flags student bank accounts misused for betting and laundering transfers — burst incoming payments, split outgoing chains, fast pass-through — and scores risk 0-100 for human review, never auto-blocking.",
+  feats:["Java core agents + Python security service + JS dashboard","Rule-based risk score with pass-through, new-sender and round-amount signals","Stress-tested: 100k transactions in 0.25s, CI green for Java, Python and JS"],
+  stack:["Java","Python","JavaScript","HTML/CSS","GitHub Actions"],lang:"Java",stars:0,forks:0,updated:"2026-12-21",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/CampusMuleGuard",home:null}
+  url:"https://github.com/Gowthamkumar09/CampusMuleGuard",home:null},
+ {name:"solo-sdk",display:"SOLO SDK",role:"new world",
+  desc:"Python SDK for self‑supervised on‑policy reinforcement learning from offline trajectories. — Built autonomously by VYNTRIX",
+  feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-21",
+  topics:["automation-platform", "python-3-11", "standard-library", "vyntrix-generated"],
+  url:"https://github.com/Gowthamkumar09/solo-sdk",home:null},
+ {name:"solo-self-supervised-onpolicy-rl",display:"SOLO SELF SUPERVISED ONPOLICY RL",role:"new world",
+  desc:"A lightweight pure‑Python library that turns offline interaction logs into self‑supervised prediction tasks and trains a simple on‑policy RL agent without any external dependencies. — Built autonomously by VYNTRIX",
+  feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-21",
+  topics:["developer-tool", "python", "standard-library", "vyntrix-generated"],
+  url:"https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl",home:null}
 ];
 var HEROES = REPOS.filter(function(r){return r.hero;});
 var ARCHIVE = REPOS.filter(function(r){return !r.hero;});
@@ -1853,7 +1799,8 @@ var TOUR_LINES=[
   "Nexora, the signal planet: a voice travels from phone to laptop, but only allowlisted commands may land.",
   "RepoForge strikes once a day — a new application built, tested and published into its own orbit.",
   "ApplyPilot reads a résumé like a star chart — scoring, matching and sealing each application.",
-  "Opportunity Lab weighs ideas against evidence, so nothing is launched on a guess."
+  "Opportunity Lab weighs ideas against evidence, so nothing is launched on a guess.",
+  "CampusMuleGuard stands guard — spotting student accounts misused as money mules before the damage spreads."
 ];
 function tourStep(){
   if(!touring)return;
@@ -1908,7 +1855,7 @@ document.addEventListener("keydown",function(e){
   else if(e.key==="ArrowLeft")agentMode?stepAgent(-1):stepRepo(-1);
   else if(e.key.toLowerCase()==="d")openSheet();
   else if(e.key.toLowerCase()==="t")touring?(stopTour(),goOverview()):startTour();
-  else if(/^[1-5]$/.test(e.key))openRepo(HEROES[Number(e.key)-1]);
+  else if(/^[1-6]$/.test(e.key))openRepo(HEROES[Number(e.key)-1]);
   else if(e.key.toLowerCase()==="q"){velYaw=-.045;}
   else if(e.key.toLowerCase()==="e"){velYaw=.045;}
 });
