@@ -7,6 +7,10 @@ or deleted (curated entries for active repos untouched), refreshes
 stars/forks/updated, updates SNAPSHOT_DATE and the README repo table
 between <!-- REPOS:START --> / <!-- REPOS:END --> markers.
 Uses GITHUB_TOKEN if set (Actions provides one). --fixture FILE for tests.
+
+Note: new worlds have no curated layout slot in index.html; the JS
+slotFor()/generatedSlot() fallback assigns them a deterministic orbit
+slot, so auto-sync can add repos without breaking the ecosystem.
 """
 import json, os, re, sys, urllib.request
 from datetime import date

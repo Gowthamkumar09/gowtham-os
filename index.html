@@ -598,6 +598,7 @@ var REPOS = [
   topics:["developer-tool", "python-3-11", "standard-library", "vyntrix-generated"],
   url:"https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval",home:null}
 ];
+REPOS.forEach(function(r){r.feats=r.feats||[];r.stack=r.stack||[];r.topics=r.topics||[];});
 var HEROES = REPOS.filter(function(r){return r.hero;});
 var ARCHIVE = REPOS.filter(function(r){return !r.hero;});
 var REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -658,6 +659,16 @@ var HERO_META = {
       ["Compare","Confidence and missing information remain visible."],
       ["Decide","Validate the problem before committing to build."]
     ]
+  },
+  "CampusMuleGuard": {
+    cls:"Money-mule detection", status:"ACTIVE",
+    flow:[
+      ["Watch","Transaction streams are monitored for mule-account patterns."],
+      ["Detect","Burst incoming payments and split outgoing chains are flagged."],
+      ["Score","Pass-through speed, new senders and round amounts feed a 0–100 risk score."],
+      ["Review","A human decides — the system never auto-blocks an account."],
+      ["Report","Evidence is packaged for the bank or college to act on."]
+    ]
   }
 };
 function repoMeta(repo){
@@ -666,8 +677,11 @@ function repoMeta(repo){
   var heroIdx = HEROES.indexOf(repo);
   var meta;
   if(heroIdx >= 0){
-    var h = HERO_META[repo.name];
-    meta = { code:"SYS." + String(heroIdx+1).padStart(2,"0"), cls:h.cls, status:h.status, flow:h.flow };
+    var h = HERO_META[repo.name] || {cls:"Principal work", status:"ACTIVE",
+      flow:[["Overview",repo.desc||"A principal project in the ecosystem."],
+            ["Build","Built primarily with " + ((repo.stack||[])[0] || repo.lang || "code") + "."],
+            ["Explore","Open the repository for code, docs and history."]]};
+    meta = { code:"SYS." + String(heroIdx+1).padStart(2,"0"), cls:h.cls, status:h.status, flow:h.flow||[] };
   } else if(repo.archived){
     meta = { code:"MOD." + String(idx+1).padStart(2,"0"), cls:"Consolidated agent", status:"ARCHIVED",
       flow:[
@@ -723,7 +737,7 @@ function repoMeta(repo){
       status:"EXPERIMENT",
       flow:[
         ["Experiment","A focused technical hypothesis is isolated in its own repository."],
-        ["Implementation","Built primarily with " + (repo.stack[0] || repo.lang || "code") + "."],
+        ["Implementation","Built primarily with " + ((repo.stack||[])[0] || repo.lang || "code") + "."],
         ["Interface","The module exposes a small, testable surface."],
         ["Archive","Results remain available as part of the public system map."]
       ]};
@@ -989,6 +1003,21 @@ var SLOTS_P={
  "VYNTRIX-Debugging-Agent":[4.8,16.4,-17,1.0],
  "VYNTRIX-Documentation-Agent":[0.5,21.5,-20,.95]
 };
+/* Deterministic orbit slot for worlds added by auto-sync that have no
+   curated slot yet — new repos must never jam the ecosystem. */
+function generatedSlot(repo,i,mode){
+  var hash=0; for(var k=0;k<repo.name.length;k++) hash=(hash*31+repo.name.charCodeAt(k))>>>0;
+  var a=i*2.399963+(hash%628)/100; /* golden angle + name hash */
+  var ring=hash%3;
+  if(mode==="p"){
+    return [Math.cos(a)*(7.5+ring*1.6), 11.6+Math.sin(a)*(8.5+ring*1.8), -14-ring*3.5, repo.hero?2.1:1.05];
+  }
+  return [2.0+Math.cos(a)*(19+ring*3.2), 8.6+Math.sin(a)*(8.8+ring*1.7), -13-ring*3.5, repo.hero?2.2:1.12];
+}
+function slotFor(repo,i,mode){
+  var slots=mode==="p"?SLOTS_P:SLOTS_D;
+  return slots[repo.name]||generatedSlot(repo,i,mode);
+}
 var CORE_D=new THREE.Vector3(2.0,8.6,-13), CORE_P=new THREE.Vector3(0,11.6,-14);
 var corePos=CORE_D.clone();
 
@@ -1005,7 +1034,7 @@ extraTicks.push(function(t){coreLight.intensity=58+Math.sin(t*1.2)*9;});
 /* every repository a world in orbit — VYNTRIX the largest */
 var orbVis={};
 REPOS.forEach(function(repo,i){
-  var slot=SLOTS_D[repo.name], r=slot[3];
+  var slot=slotFor(repo,i,"d"), r=slot[3];
   var vis=buildOrbVisual(r,orbColor(repo,i),1000+i*137,{
     arcs:repo.hero?150:92,
     opacity:repo.archived?.3:.44,
@@ -1221,14 +1250,13 @@ function applyLayout(){
   var mode=(innerWidth/innerHeight<0.85)?"p":"d";
   if(mode===layoutMode)return;
   layoutMode=mode;
-  var slots=mode==="p"?SLOTS_P:SLOTS_D;
   corePos.copy(mode==="p"?CORE_P:CORE_D);
   coreOrb.group.position.copy(corePos);coreOrb.setBaseY(corePos.y);
   coreOrb.group.scale.setScalar(mode==="p"?.92:1);
   coreLight.position.copy(corePos);
   orbitPaths.position.copy(corePos);
   REPOS.forEach(function(repo,i){
-    var slot=slots[repo.name];
+    var slot=slotFor(repo,i,mode);
     linePos.set([corePos.x,corePos.y,corePos.z,slot[0],slot[1],slot[2]],i*6);
     var st=repo._station, vis=orbVis[repo.name];
     vis.group.scale.setScalar(mode==="p"?(repo.hero?.92:.8):1);
@@ -1334,7 +1362,7 @@ var MONTHS=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","D
 function fmtDate(iso){var p=iso.split("-");return p[2]+" "+MONTHS[+p[1]-1]+" "+p[0];}
 
 var SHORT={"VYNTRIX":"VYNTRIX","Nexora-control-with-ai-bot":"NEXORA","repoforge":"REPOFORGE",
-  "ApplyPilot":"APPLYPILOT","opportunity-lab":"OPPORTUNITY"};
+  "ApplyPilot":"APPLYPILOT","opportunity-lab":"OPPORTUNITY","CampusMuleGuard":"MULEGUARD"};
 HEROES.forEach(function(repo,i){
   var b=document.createElement("button");b.type="button";b.dataset.name=repo.name;
   b.innerHTML='<span class="r-num"></span><span class="r-name"></span>';
@@ -1379,7 +1407,7 @@ function openRepo(repo,keepTour,forceDossier){
   $("p-repo").textContent="github.com/Gowthamkumar09/"+repo.name;
   $("p-desc").textContent=repo.desc;
   $("p-flow").innerHTML="";
-  repoMeta(repo).flow.forEach(function(step,i){
+  (repoMeta(repo).flow||[]).forEach(function(step,i){
     var row=document.createElement("div");row.className="flow-step";
     row.innerHTML='<div class="flow-num"></div><div><h3></h3><p></p></div>';
     row.querySelector(".flow-num").textContent=i+1;
@@ -1394,7 +1422,7 @@ function openRepo(repo,keepTour,forceDossier){
       var li=document.createElement("li");li.textContent=x;return li.outerHTML;
     }).join("");
   }else fw.style.display="none";
-  $("p-stack").innerHTML=repo.stack.map(function(s){
+  $("p-stack").innerHTML=(repo.stack||[]).map(function(s){
     var sp=document.createElement("span");sp.textContent=s;return sp.outerHTML;
   }).join("");
   $("f-lang").textContent=repo.lang||"—";
