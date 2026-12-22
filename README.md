@@ -4,7 +4,7 @@
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
-14 projects as glowing worlds in one living ecosystem.
+17 projects as glowing worlds in one living ecosystem.
 Drag for a full 360° view. Click any world to explore it.
 Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see what it does.
 
@@ -35,7 +35,7 @@ new active repos become new worlds, archived repos leave the ecosystem.
 | Click a project | Camera flies to it, dossier opens: purpose, flow, stack, links |
 | Click VYNTRIX | All 25 agents appear, rotating around it on orbit rings |
 | Click an agent | Panel explains that agent's job in plain language |
-| Directory | Search and filter all 14 projects |
+| Directory | Search and filter all 17 projects |
 | Guided tour | Automatic flight through the principal works |
 
 ## Project structure
@@ -165,9 +165,12 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 | [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | 0 | 2026-12-18 |
 | [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | 1 | 2026-12-20 |
 | [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | 0 | 2026-12-19 |
+| [COLLEGE_COMPLAINTS_BOX](https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX) | JavaScript | 0 | 2026-12-20 |
 | [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | 0 | 2026-12-20 |
 | [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | 0 | 2026-12-21 |
 | [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | Java | 0 | 2026-12-21 |
 | [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk) | Python | 0 | 2026-12-21 |
-| [solo-self-supervised-onpolicy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl) | Python | 0 | 2026-12-21 |
+| [aurorua-toolkit](https://github.com/Gowthamkumar09/aurorua-toolkit) | Python | 0 | 2026-12-22 |
+| [fleet-asset-registry](https://github.com/Gowthamkumar09/fleet-asset-registry) | JavaScript | 0 | 2026-12-22 |
+| [repeatmem-scope-aware-retrieval](https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval) | Python | 0 | 2026-12-22 |
 <!-- REPOS:END -->
