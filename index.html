@@ -50,7 +50,7 @@ button:hover,.btn:hover{border-color:var(--acc);color:var(--acc)}
 #timeline{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:none;gap:10px;align-items:center;background:rgba(6,9,16,.94);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:12px 16px;z-index:5;width:min(560px,calc(100% - 32px))}
 #timeline.open{display:flex} #timeline input{flex:1;margin:0;width:auto;padding:0;box-shadow:none;accent-color:var(--acc)}
 #panel::-webkit-scrollbar,#dir::-webkit-scrollbar{width:8px}#panel::-webkit-scrollbar-thumb,#dir::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:999px}#panel::-webkit-scrollbar-track,#dir::-webkit-scrollbar-track{background:transparent}
-@media (max-width:640px){#stats{display:none}#filters{bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 32px)}}
+@media (max-width:640px){#stats{display:block;top:auto;bottom:calc(64px + env(safe-area-inset-bottom,0px));right:12px;font-size:10px;padding:7px 10px;max-width:62vw}#legend{display:none}#filters{bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 32px)}}
 #boot{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.2em;z-index:6;transition:opacity .9s}
 #boot small{display:block;margin-top:10px;color:var(--mut);letter-spacing:.08em}
 @media (max-width:640px){.brand{font-size:15px}#legend{display:none}input{margin-left:0;order:3;width:100%}#dir{top:calc(132px + env(safe-area-inset-top,0px))}}
@@ -305,7 +305,9 @@ const REPOFORGE_MADE=["expense-pulse-manager","spaced-recall-academy","fleet-ass
 const VYNTRIX_MADE=["solo-sdk","darc-edge-video-accelerator","aurorua-toolkit","repeatmem-scope-aware-retrieval","accelerating-video-world-models-edge-darc","solo-self-supervised-on-policy-rl","solo-self-supervised-onpolicy-rl"];
 const PARENT_OF={"resume-agent":"ApplyPilot","ai-resume-architect":"ApplyPilot","laptop-control-and-tracking-system":"Nexora-control-with-ai-bot",
 "accelerating-video-world-models-edge-darc":"darc-edge-video-accelerator","nexus-multi-agent-cli":"nexus-multi-agent-watch",
-"opportunity-lab-itch-feed":"opportunity-lab","solo-self-supervised-on-policy-rl":"solo-sdk","solo-self-supervised-onpolicy-rl":"solo-sdk"};
+"opportunity-lab-itch-feed":"opportunity-lab","solo-self-supervised-on-policy-rl":"solo-sdk","solo-self-supervised-onpolicy-rl":"solo-sdk",
+"VYNTRIX-Research-Agent":"VYNTRIX","VYNTRIX-Software-Architect":"VYNTRIX","VYNTRIX-Frontend-Agent":"VYNTRIX","VYNTRIX-Backend-Agent":"VYNTRIX",
+"VYNTRIX-Database-Agent":"VYNTRIX","VYNTRIX-Testing-Agent":"VYNTRIX","VYNTRIX-Debugging-Agent":"VYNTRIX","VYNTRIX-Documentation-Agent":"VYNTRIX"};
 const KB={"VYNTRIX":720,"Nexora-control-with-ai-bot":434,"repoforge":43,"ApplyPilot":2048,"opportunity-lab":1524,"CampusMuleGuard":220,"gowtham-os":90};
 function hash(s){let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h}
 const byName={}; REPOS.forEach(r=>byName[r.name]=r);
@@ -531,7 +533,7 @@ const clock=new THREE.Clock();
     if(r.par&&!(foc===r||foc===r.par||hov===r||r.t===1&&q.value.trim()))vis=0;
     if(r.par===VX&&foc!==VX&&foc!==r&&hov!==r&&!q.value.trim())vis=0;
     r.l.style.transform=`translate(${(tmp.x*.5+.5)*innerWidth}px,${(-tmp.y*.5+.5)*innerHeight}px) translate(-50%,-100%)`;
-    r.l.style.opacity=vis*(.3+.7*r.v)*(foc&&foc!==r&&foc!==r.par?.35:1);r.l.classList.toggle("on",r===hov||r===foc)});
+    r.l.style.opacity=vis*r.v*(foc&&foc!==r&&foc!==r.par?.35:1);r.l.classList.toggle("on",r===hov||r===foc)});
   renderer.render(scene,camera);requestAnimationFrame(loop)})();
 window.__booted=true;clearTimeout(window.__bootTimer);
 setTimeout(()=>{const b=$("boot");b.style.opacity=0;setTimeout(()=>b.style.display="none",950)},700);
