@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gowtham.OS – Technical spheres</title>
+<title>Gowtham Github Portfolio – Technical spheres</title>
 <meta name="description" content="Interactive 3D map of Gowtham Kumar's GitHub repositories as technical wireframe spheres clustered around a glowing profile core. Archived repos orbit their parent project. Hover, click to inspect, search, directory, or take a tour.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,11 +53,11 @@ button:hover,.btn:hover{border-color:var(--acc);color:var(--acc)}
 @media (max-width:640px){#stats{display:none}#filters{bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 32px)}}
 #boot{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.2em;z-index:6;transition:opacity .9s}
 #boot small{display:block;margin-top:10px;color:var(--mut);letter-spacing:.08em}
-@media (max-width:640px){#legend{display:none}input{margin-left:0;order:3;width:100%}#dir{top:calc(132px + env(safe-area-inset-top,0px))}}
+@media (max-width:640px){.brand{font-size:15px}#legend{display:none}input{margin-left:0;order:3;width:100%}#dir{top:calc(132px + env(safe-area-inset-top,0px))}}
 /* Typography: Geist headings · Inter body · Manrope labels/HUD · Sora futuristic accents */
-.brand{font-family:var(--font-head);font-weight:700;letter-spacing:.14em}
+.brand{font-family:var(--font-head);font-weight:700;letter-spacing:.04em;font-size:clamp(14px,2vw,17px);white-space:nowrap;max-width:100%}
 .brand small{font-family:var(--font-alt);font-weight:500}
-#boot{font-family:var(--font-head);font-weight:600}
+#boot{font-family:var(--font-head);font-weight:700;letter-spacing:.04em;font-size:clamp(20px,4.5vw,30px);padding:0 20px}
 #boot small{font-family:var(--font-alt);font-weight:500}
 #panel h2{font-family:var(--font-head);font-weight:600;letter-spacing:-.01em}
 #dir h3{font-family:var(--font-head);font-weight:600}
@@ -78,9 +78,9 @@ code,kbd{font-family:var(--font-mono)}
 </style></head>
 <body>
 <canvas id="c"></canvas><div id="labels"></div>
-<div id="boot"><div>GOWTHAM.OS<small>assembling the ecosystem…</small></div></div>
+<div id="boot"><div>Gowtham Github Portfolio<small>assembling the ecosystem…</small></div></div>
 <div class="hud">
-  <div class="brand">GOWTHAM.OS<small id="brandsub">Technical spheres · all repositories</small></div>
+  <div class="brand">Gowtham Github Portfolio<small id="brandsub">Technical spheres · all repositories</small></div>
   <input id="q" placeholder="Search repos, languages, tech (press /)" autocomplete="off" aria-label="Search repositories">
   <button id="dirbtn">Directory</button>
   <button id="recruiter">Recruiter mode</button>

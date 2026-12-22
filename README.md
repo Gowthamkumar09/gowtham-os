@@ -1,6 +1,6 @@
 <div align="center">
 
-# GOWTHAM.OS — Technical Spheres
+# Gowtham Github Portfolio — Technical Spheres
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
