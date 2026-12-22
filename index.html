@@ -26,7 +26,7 @@ button:hover,.btn:hover{border-color:var(--acc);color:var(--acc)}
 .lb{position:absolute;left:0;top:0;font-size:11px;color:var(--fg);background:rgba(2,3,10,.55);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:2px 8px;text-shadow:0 1px 4px #000;white-space:nowrap;will-change:transform}
 .lb.on{color:var(--acc)} .lb.arch{color:var(--mut)}
 #tip{position:fixed;left:0;top:0;pointer-events:none;padding:5px 12px;background:rgba(6,9,16,.94);border:1px solid var(--acc);border-radius:999px;box-shadow:0 8px 28px rgba(0,0,0,.45);font-size:11px;opacity:0;white-space:nowrap;z-index:4}
-#legend{position:fixed;left:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));color:var(--mut);font-size:11px;max-width:44vw;z-index:3;background:rgba(6,9,16,.72);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:9px 13px;backdrop-filter:blur(8px)}
+#legend{position:fixed;left:16px;bottom:calc(108px + env(safe-area-inset-bottom,0px));color:var(--mut);font-size:11px;max-width:44vw;z-index:3;background:rgba(6,9,16,.72);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:9px 13px;backdrop-filter:blur(8px)}
 #panel{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(370px,calc(100% - 32px));max-height:72vh;overflow:auto;background:rgba(6,9,16,.94);backdrop-filter:blur(12px);border:1px solid var(--line);border-top:2px solid var(--acc);border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:20px;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .35s,transform .35s;z-index:4}
 #panel.open{opacity:1;transform:none;pointer-events:auto}
 #panel h2{margin:2px 0 6px;font-size:19px;word-break:break-word}
@@ -43,15 +43,16 @@ button:hover,.btn:hover{border-color:var(--acc);color:var(--acc)}
 #dir button{display:block;width:100%;text-align:left;border:0;border-radius:12px;padding:8px 11px;background:none;box-shadow:none;backdrop-filter:none;white-space:normal}
 #dir button:hover{background:rgba(90,209,255,.09)}
 #dir button small{color:var(--mut)} #dir .arch{opacity:.55}
-#filters{position:fixed;left:16px;bottom:calc(52px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;flex-wrap:wrap;z-index:3;max-width:70vw}
-#filters button{padding:6px 13px;font-size:11px} #filters button.on{border-color:var(--cy);color:var(--cy);background:rgba(255,209,102,.12)}
+#filters{position:fixed;left:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;flex-wrap:wrap;z-index:7;max-width:min(720px,calc(100vw - 430px));padding:6px;background:rgba(6,9,16,.82);border:1px solid rgba(255,255,255,.14);border-radius:24px;backdrop-filter:blur(10px);box-shadow:0 12px 36px rgba(0,0,0,.5)}
+#filters button{padding:6px 13px;font-size:11px;flex:0 0 auto} #filters button.on{border-color:var(--cy);color:var(--cy);background:rgba(255,209,102,.12)}
 #stats{position:fixed;right:16px;top:calc(64px + env(safe-area-inset-top,0px));text-align:right;color:var(--mut);font-size:11px;z-index:3;pointer-events:none;background:rgba(6,9,16,.72);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:9px 13px;backdrop-filter:blur(8px)}
 #stats b{color:var(--fg)}
 #timeline{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:none;gap:10px;align-items:center;background:rgba(6,9,16,.94);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:12px 16px;z-index:5;width:min(560px,calc(100% - 32px))}
 #timeline.open{display:flex} #timeline input{flex:1;margin:0;width:auto;padding:0;box-shadow:none;accent-color:var(--acc)}
 #panel::-webkit-scrollbar,#dir::-webkit-scrollbar{width:8px}#panel::-webkit-scrollbar-thumb,#dir::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:999px}#panel::-webkit-scrollbar-track,#dir::-webkit-scrollbar-track{background:transparent}
-@media (max-width:640px){#stats{display:block;top:auto;bottom:calc(64px + env(safe-area-inset-bottom,0px));right:12px;font-size:10px;padding:7px 10px;max-width:62vw}#legend{display:none}#filters{bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 32px)}}
-#boot{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.2em;z-index:6;transition:opacity .9s}
+@media (max-width:900px){#filters{max-width:calc(100vw - 32px)}}
+@media (max-width:640px){#stats{display:block;top:calc(150px + env(safe-area-inset-top,0px));bottom:auto;right:12px;font-size:10px;padding:7px 10px;max-width:62vw}#legend{display:none}#filters{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:none}#filters button{padding:6px 10px}#timeline{bottom:calc(116px + env(safe-area-inset-bottom,0px))}}
+#boot{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.2em;z-index:10;transition:opacity .9s}
 #boot small{display:block;margin-top:10px;color:var(--mut);letter-spacing:.08em}
 @media (max-width:640px){.brand{font-size:15px}#legend{display:none}input{margin-left:0;order:3;width:100%}#dir{top:calc(132px + env(safe-area-inset-top,0px))}}
 /* Typography: Geist headings · Inter body · Manrope labels/HUD · Sora futuristic accents */
@@ -90,7 +91,7 @@ code,kbd{font-family:var(--font-mono)}
 <div id="tip"></div>
 <div id="stats"></div>
 <div id="filters" role="group" aria-label="Filter repositories">
-<button data-f="all" class="on">All</button><button data-f="active">Active</button><button data-f="archived">Archived</button><button data-f="vyntrix">VYNTRIX-made</button><button data-f="repoforge">RepoForge-made</button><button data-f="heroes">Heroes</button>
+<button data-f="all" class="on">All</button><button data-f="archived">Archived</button><button data-f="active">Active</button><button data-f="vyntrix">VYNTRIX-made</button><button data-f="repoforge">RepoForge-made</button><button data-f="heroes">Heroes</button>
 </div>
 <div id="timeline"><button id="tlplay">▶ Play</button><input id="tlrange" type="range" min="0" max="100" value="100" aria-label="Timeline date"><span id="tldate"></span><button id="tlclose">✕</button></div>
 <div id="legend">Drag to orbit · scroll to zoom · click a sphere to inspect. Gold diamond = principal work. Wide ring = live demo. Sparks = stars. Dim small spheres = archived old versions. RepoForge-made repos orbit RepoForge; click VYNTRIX: its 25 agents orbit it. Open a generated repo: heading says who made it.</div>
