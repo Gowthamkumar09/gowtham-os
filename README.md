@@ -39,7 +39,8 @@ archived repos are kept and marked, only deleted repos leave.
 | Click an agent | Panel explains that agent's job in plain language |
 | Directory | Every repository: principal, active, archived old versions, 25 agents |
 | Guided tour | Automatic flight through the principal works |
-| Filters | All / Active / Archived / VYNTRIX-made / Heroes |
+| Filters | All / Active / Archived / VYNTRIX-made / RepoForge-made / Heroes |
+| Generator orbit | RepoForge-made repos orbit RepoForge; opening a generated repo shows “Made by RepoForge” / “Made by VYNTRIX” in its heading |
 | Old → new lines | Glowing line from each archived old version to its current version |
 | Live stats HUD | Repo counts, stars, contributions snapshot, last sync date |
 | Timeline | Play repositories appearing by creation date |
@@ -70,7 +71,7 @@ No build step. No dependencies to install. Open `index.html` and it runs.
 3. Open `scripts/update_repos.py`, set `USER` to your GitHub username, and
    replace the curated project data in `index.html` — names, descriptions,
    stacks, links — with your own principal works. New active repos are then
-   added automatically by the daily sync; archived repos are removed.
+   added automatically by the daily sync; archived repos are kept and marked “Archived — old version”.
 4. Go to **Settings → Pages** → Source: **Deploy from a branch** →
    Branch: `main`, folder: `/ (root)` → **Save**
 5. Wait about a minute. Your site is live at
@@ -103,7 +104,7 @@ The recipe, if you want to understand every layer:
    Think / Build / Verify / Ship; clicking an agent explains its role.
 6. **Data** — Curated project dossiers are baked into the page; a GitHub
    Actions sync (`scripts/update_repos.py`, daily 07:00 IST) adds new active
-   repos as worlds, prunes archived ones, and refreshes stars and dates.
+   repos as worlds (archived kept, marked old version), preserves generator (RepoForge/VYNTRIX-made) fields, and refreshes stars and dates.
 7. **Ship** — One self-contained `index.html` on GitHub Pages.
 
 ## Show it on your GitHub profile
