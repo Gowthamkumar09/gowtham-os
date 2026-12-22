@@ -46,11 +46,11 @@ def entry(r):
             "  desc:%s,\n"
             "  feats:[],stack:[%s],lang:%s,stars:%d,forks:%d,updated:%s,\n"
             "  topics:%s,\n"
-            "  url:%s,home:%s,archived:%d}" % (
+            "  url:%s,home:%s,archived:%d,created:%s}" % (
                 js(name), js(name.replace("-", " ").upper()), js(desc),
                 js(lang), js(lang), r.get("stargazers_count", 0), r.get("forks_count", 0),
                 js((r.get("updated_at") or "")[:10]), js(r.get("topics") or []),
-                js(r["html_url"]), js(r.get("homepage") or None), 1 if r.get("archived") else 0))
+                js(r["html_url"]), js(r.get("homepage") or None), 1 if r.get("archived") else 0, js((r.get("created_at") or "")[:10])))
 
 def prune(html, keep):
     """Remove REPOS entries not in keep (archived/excluded/deleted repos)."""
@@ -92,8 +92,8 @@ def main():
         pat = re.compile(r'(\{name:"%s".*?stars:)\d+(,forks:)\d+(,updated:")[^"]*(")' % re.escape(r["name"]), re.S)
         html = pat.sub(lambda m: f'{m.group(1)}{r.get("stargazers_count",0)}{m.group(2)}{r.get("forks_count",0)}{m.group(3)}{(r.get("updated_at") or "")[:10]}{m.group(4)}', html, count=1)
     for r in repos:
-        pat = re.compile(r'(\{name:"%s".*?home:(?:null|"[^"]*"))(,archived:\d+)?(\})' % re.escape(r["name"]), re.S)
-        html = pat.sub(lambda m: f'{m.group(1)},archived:{1 if r.get("archived") else 0}{m.group(3)}', html, count=1)
+        pat = re.compile(r'(\{name:"%s".*?home:(?:null|"[^"]*"))(?:,archived:\d+)?(?:,created:"[^"]*")?(\})' % re.escape(r["name"]), re.S)
+        html = pat.sub(lambda m: f'{m.group(1)},archived:{1 if r.get("archived") else 0},created:"{(r.get("created_at") or "")[:10]}"{m.group(2)}', html, count=1)
     today = date.today().strftime("%d %b %Y").upper()
     html = re.sub(r'var SNAPSHOT_DATE = "[^"]*";', f'var SNAPSHOT_DATE = "{today}";', html)
     html_path.write_text(html)

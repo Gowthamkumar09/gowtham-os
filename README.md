@@ -39,6 +39,13 @@ archived repos are kept and marked, only deleted repos leave.
 | Click an agent | Panel explains that agent's job in plain language |
 | Directory | Every repository: principal, active, archived old versions, 25 agents |
 | Guided tour | Automatic flight through the principal works |
+| Filters | All / Active / Archived / VYNTRIX-made / Heroes |
+| Old → new lines | Glowing line from each archived old version to its current version |
+| Live stats HUD | Repo counts, stars, contributions snapshot, last sync date |
+| Timeline | Play repositories appearing by creation date |
+| Language colours | Sphere + band coloured by primary language |
+| Recruiter mode | Only the 6 principal works |
+| Search | Repos, languages, tech, "archived" (press /) |
 
 ## Project structure
 
