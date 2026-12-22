@@ -1,11 +1,11 @@
 <div align="center">
 
-# GOWTHAM.OS — The Living Ecosystem
+# GOWTHAM.OS — Technical Spheres
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
-17 projects as glowing worlds in one living ecosystem.
-Drag for a full 360° view. Click any world to explore it.
+34 projects as glowing worlds — every public repository, active and archived.
+Technical wireframe spheres clustered around a glowing profile core. Drag to orbit, scroll to zoom, click any sphere to inspect it.
 Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see what it does.
 
 **[Live Website](https://gowthamkumar09.github.io/gowtham-os/)** ·
@@ -24,9 +24,11 @@ Every project is a glowing wireframe planet floating in dark space, connected
 by light threads to a bright core. Principal works — VYNTRIX, CampusMuleGuard, Nexora, RepoForge,
 ApplyPilot, Opportunity Lab — are the larger worlds. The rest complete the ecosystem.
 
-Old versions are archived and labelled, generated apps show whether VYNTRIX or
-RepoForge made them, and this ecosystem auto-syncs daily at 07:00 IST:
-new active repos become new worlds, archived repos leave the ecosystem.
+Archived repositories stay in the ecosystem as smaller, dim spheres orbiting
+their current version, labelled **"Archived — old version"** with a link to the
+replacement (e.g. resume-agent → ApplyPilot, VYNTRIX agent repos → VYNTRIX).
+This ecosystem auto-syncs daily at 07:00 IST: new repos become new worlds,
+archived repos are kept and marked, only deleted repos leave.
 
 | Feature | What happens |
 |---|---|
@@ -35,14 +37,14 @@ new active repos become new worlds, archived repos leave the ecosystem.
 | Click a project | Camera flies to it, dossier opens: purpose, flow, stack, links |
 | Click VYNTRIX | All 25 agents appear, rotating around it on orbit rings |
 | Click an agent | Panel explains that agent's job in plain language |
-| Directory | Search and filter all 17 projects |
+| Directory | Every repository: principal, active, archived old versions, 25 agents |
 | Guided tour | Automatic flight through the principal works |
 
 ## Project structure
 
 ```text
 gowtham-os/
-├── index.html            Complete portfolio in one self-contained file (Three.js inlined)
+├── index.html            Complete portfolio (Technical Spheres, Three.js via CDN)
 ├── assets/               Static assets
 ├── scripts/update_repos.py  Daily auto-sync from the GitHub API
 ├── .github/workflows/    Scheduled sync (07:00 IST daily)
@@ -154,23 +156,40 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 ## All repositories (auto-synced daily)
 
 <!-- REPOS:START -->
-| Repo | Language | Stars | Updated |
-|---|---|---:|---|
-| [Nexora-control-with-ai-bot](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Python | 3 | 2026-12-18 |
-| [opportunity-lab](https://github.com/Gowthamkumar09/opportunity-lab) | HTML | 0 | 2026-10-18 |
-| [ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot) | Python | 3 | 2026-12-18 |
-| [Bug_Bot](https://github.com/Gowthamkumar09/Bug_Bot) | Python | 0 | 2026-12-17 |
-| [spark-http-mesh](https://github.com/Gowthamkumar09/spark-http-mesh) | JavaScript | 0 | 2026-12-18 |
-| [repoforge](https://github.com/Gowthamkumar09/repoforge) | JavaScript | 1 | 2026-12-19 |
-| [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | 0 | 2026-12-18 |
-| [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | 1 | 2026-12-20 |
-| [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | 0 | 2026-12-19 |
-| [COLLEGE_COMPLAINTS_BOX](https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX) | JavaScript | 0 | 2026-12-20 |
-| [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | 0 | 2026-12-20 |
-| [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | 0 | 2026-12-21 |
-| [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | Java | 0 | 2026-12-21 |
-| [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk) | Python | 0 | 2026-12-21 |
-| [aurorua-toolkit](https://github.com/Gowthamkumar09/aurorua-toolkit) | Python | 0 | 2026-12-22 |
-| [fleet-asset-registry](https://github.com/Gowthamkumar09/fleet-asset-registry) | JavaScript | 0 | 2026-12-22 |
-| [repeatmem-scope-aware-retrieval](https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval) | Python | 0 | 2026-12-22 |
+| Repo | Language | Status | Stars | Updated |
+|---|---|---|---:|---|
+| [Nexora-control-with-ai-bot](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Python | Active | 3 | 2026-12-18 |
+| [opportunity-lab](https://github.com/Gowthamkumar09/opportunity-lab) | HTML | Active | 0 | 2026-10-18 |
+| [ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot) | Python | Active | 3 | 2026-12-18 |
+| [Bug_Bot](https://github.com/Gowthamkumar09/Bug_Bot) | Python | Active | 0 | 2026-12-17 |
+| [spark-http-mesh](https://github.com/Gowthamkumar09/spark-http-mesh) | JavaScript | Active | 0 | 2026-12-18 |
+| [repoforge](https://github.com/Gowthamkumar09/repoforge) | JavaScript | Active | 1 | 2026-12-19 |
+| [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | Active | 0 | 2026-12-18 |
+| [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | Active | 1 | 2026-12-20 |
+| [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | Active | 0 | 2026-12-19 |
+| [gowtham-os](https://github.com/Gowthamkumar09/gowtham-os) | HTML | Active | 0 | 2026-12-20 |
+| [Gowthamkumar09](https://github.com/Gowthamkumar09/Gowthamkumar09) | Python | Active | 0 | 2026-12-20 |
+| [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | Active | 0 | 2026-12-20 |
+| [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | Active | 0 | 2026-12-21 |
+| [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | Java | Active | 0 | 2026-12-21 |
+| [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk) | Python | Active | 0 | 2026-12-21 |
+| [aurorua-toolkit](https://github.com/Gowthamkumar09/aurorua-toolkit) | Python | Active | 0 | 2026-12-22 |
+| [fleet-asset-registry](https://github.com/Gowthamkumar09/fleet-asset-registry) | JavaScript | Active | 0 | 2026-12-22 |
+| [repeatmem-scope-aware-retrieval](https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval) | Python | Active | 0 | 2026-12-22 |
+| [laptop-control-and-tracking-system](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Python | Archived — old version | 3 | 2026-12-21 |
+| [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed) | HTML | Archived — old version | 0 | 2026-12-21 |
+| [resume-agent](https://github.com/Gowthamkumar09/resume-agent) | Python | Archived — old version | 3 | 2026-12-21 |
+| [nexus-multi-agent-cli](https://github.com/Gowthamkumar09/nexus-multi-agent-cli) | JavaScript | Archived — old version | 0 | 2026-12-21 |
+| [ai-resume-architect](https://github.com/Gowthamkumar09/ai-resume-architect) | JavaScript | Archived — old version | 0 | 2026-12-21 |
+| [VYNTRIX-Research-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Research-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Software-Architect](https://github.com/Gowthamkumar09/VYNTRIX-Software-Architect) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Frontend-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Frontend-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Backend-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Backend-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Database-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Database-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Testing-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Testing-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Debugging-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Debugging-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [VYNTRIX-Documentation-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Documentation-Agent) | JavaScript | Archived — old version | 0 | 2026-12-19 |
+| [accelerating-video-world-models-edge-darc](https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc) | Python | Archived — old version | 0 | 2026-12-21 |
+| [solo-self-supervised-on-policy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-on-policy-rl) | Python | Archived — old version | 0 | 2026-12-21 |
+| [solo-self-supervised-onpolicy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl) | Python | Archived — old version | 0 | 2026-12-22 |
 <!-- REPOS:END -->

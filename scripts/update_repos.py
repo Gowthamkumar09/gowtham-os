@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
 """Auto-sync GOWTHAM.OS with live GitHub repos.
 
-Fetches public repos for USER, appends any new non-archived repo as a new
-world in index.html REPOS, prunes worlds whose repo is archived, excluded
-or deleted (curated entries for active repos untouched), refreshes
+Fetches ALL public repos for USER (archived included, marked archived —
+old versions orbit their current version in the UI), appends any new repo
+as a new world in index.html REPOS, prunes only worlds whose repo is
+deleted or private (curated entries untouched), refreshes
 stars/forks/updated, updates SNAPSHOT_DATE and the README repo table
 between <!-- REPOS:START --> / <!-- REPOS:END --> markers.
 Uses GITHUB_TOKEN if set (Actions provides one). --fixture FILE for tests.
 
-Note: new worlds have no curated layout slot in index.html; the JS
-slotFor()/generatedSlot() fallback assigns them a deterministic orbit
-slot, so auto-sync can add repos without breaking the ecosystem.
+Note: index.html assigns deterministic ring/orbit slots by group and
+parent mapping, so auto-sync can add repos without breaking the ecosystem.
 """
 import json, os, re, sys, urllib.request
 from datetime import date
 from pathlib import Path
 
 USER = "Gowthamkumar09"
-EXCLUDE = {"gowtham-os", "Gowthamkumar09"}  # portfolio itself + profile repo
+EXCLUDE = set()  # all repos shown, incl. portfolio + profile + archived
 ROOT = Path(__file__).resolve().parent.parent
 
 def fetch():
@@ -46,11 +46,11 @@ def entry(r):
             "  desc:%s,\n"
             "  feats:[],stack:[%s],lang:%s,stars:%d,forks:%d,updated:%s,\n"
             "  topics:%s,\n"
-            "  url:%s,home:%s}" % (
+            "  url:%s,home:%s,archived:%d}" % (
                 js(name), js(name.replace("-", " ").upper()), js(desc),
                 js(lang), js(lang), r.get("stargazers_count", 0), r.get("forks_count", 0),
                 js((r.get("updated_at") or "")[:10]), js(r.get("topics") or []),
-                js(r["html_url"]), js(r.get("homepage") or None)))
+                js(r["html_url"]), js(r.get("homepage") or None), 1 if r.get("archived") else 0))
 
 def prune(html, keep):
     """Remove REPOS entries not in keep (archived/excluded/deleted repos)."""
@@ -78,10 +78,11 @@ def main():
     repos = [r for r in fetch() if not r.get("private") and r["name"] not in EXCLUDE]
     html_path, readme_path = ROOT / "index.html", ROOT / "README.md"
     html = html_path.read_text()
-    keep = {r["name"] for r in repos if not r.get("archived")}
+    keep = {r["name"] for r in repos}  # archived kept, labelled old version
     html, removed = prune(html, keep)
-    existing = set(re.findall(r'\{name:"([^"]+)"', html.split("var HEROES")[0]))
-    new = [r for r in repos if r["name"] not in existing and not r.get("archived")]
+    seg = html[html.index("var REPOS = ["):html.index("\n];", html.index("var REPOS = ["))]
+    existing = set(re.findall(r'\{name:"([^"]+)"', seg))
+    new = [r for r in repos if r["name"] not in existing]
     if new:
         i = html.index("var REPOS = [")
         j = html.index("\n];", i)
@@ -90,13 +91,17 @@ def main():
     for r in repos:
         pat = re.compile(r'(\{name:"%s".*?stars:)\d+(,forks:)\d+(,updated:")[^"]*(")' % re.escape(r["name"]), re.S)
         html = pat.sub(lambda m: f'{m.group(1)}{r.get("stargazers_count",0)}{m.group(2)}{r.get("forks_count",0)}{m.group(3)}{(r.get("updated_at") or "")[:10]}{m.group(4)}', html, count=1)
+    for r in repos:
+        pat = re.compile(r'(\{name:"%s".*?home:(?:null|"[^"]*"))(,archived:\d+)?(\})' % re.escape(r["name"]), re.S)
+        html = pat.sub(lambda m: f'{m.group(1)},archived:{1 if r.get("archived") else 0}{m.group(3)}', html, count=1)
     today = date.today().strftime("%d %b %Y").upper()
     html = re.sub(r'var SNAPSHOT_DATE = "[^"]*";', f'var SNAPSHOT_DATE = "{today}";', html)
     html_path.write_text(html)
-    count = len(set(re.findall(r'\{name:"([^"]+)"', html.split("var HEROES")[0])))
-    rows = "\n".join(f"| [{r['name']}]({r['html_url']}) | {r.get('language') or '—'} | {r.get('stargazers_count',0)} | {(r.get('updated_at') or '')[:10]} |"
-                     for r in sorted(repos, key=lambda r: r.get("created_at", "")) if not r.get("archived"))
-    table = f"<!-- REPOS:START -->\n| Repo | Language | Stars | Updated |\n|---|---|---:|---|\n{rows}\n<!-- REPOS:END -->"
+    seg = html[html.index("var REPOS = ["):html.index("\n];", html.index("var REPOS = ["))]
+    count = len(set(re.findall(r'\{name:"([^"]+)"', seg)))
+    rows = "\n".join(f"| [{r['name']}]({r['html_url']}) | {r.get('language') or '—'} | {'Archived — old version' if r.get('archived') else 'Active'} | {r.get('stargazers_count',0)} | {(r.get('updated_at') or '')[:10]} |"
+                     for r in sorted(repos, key=lambda r: (bool(r.get("archived")), r.get("created_at", ""))))
+    table = f"<!-- REPOS:START -->\n| Repo | Language | Status | Stars | Updated |\n|---|---|---|---:|---|\n{rows}\n<!-- REPOS:END -->"
     readme = readme_path.read_text()
     if "<!-- REPOS:START -->" in readme:
         readme = re.sub(r"<!-- REPOS:START -->.*?<!-- REPOS:END -->", table, readme, flags=re.S)
