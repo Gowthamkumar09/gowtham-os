@@ -102,6 +102,16 @@ code,kbd{font-family:var(--font-mono)}
   <div class="row"><a class="btn" id="pg" target="_blank" rel="noopener">GitHub</a><a class="btn off" id="pdm" target="_blank" rel="noopener">Live demo</a></div>
   <button id="back">Back to overview</button>
 </aside>
+<script>
+/* boot safety: never infinite-stuck — if init fails or CDN dies, show retry */
+window.__booted=false;
+window.__bootFail=function(){if(window.__booted)return;var b=document.getElementById("boot");if(!b)return;
+  b.style.opacity=1;b.style.display="flex";var s=b.querySelector("small");
+  if(s)s.textContent="Ecosystem failed to load — check connection, tap to retry.";
+  b.style.cursor="pointer";b.onclick=function(){location.reload()}};
+window.__bootTimer=setTimeout(window.__bootFail,6000);
+window.addEventListener("error",function(){setTimeout(window.__bootFail,300)});
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 "use strict";
@@ -342,7 +352,7 @@ document.getElementById("brandsub").textContent="Technical spheres · "+REPOS.le
 const V3=THREE.Vector3,$=id=>document.getElementById(id);
 const renderer=new THREE.WebGLRenderer({canvas:$("c"),antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputEncoding=THREE.sRGBEncoding;renderer.setClearColor(0x02030a,1);if(THREE.ACESFilmicToneMapping){renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.82}
-const scene=new THREE.Scene();scene.background=new THREE.Color(0x02030a);scene.fog=new THREE.FogExp2(0x02030a,.0016);camera=new THREE.PerspectiveCamera(50,1,.1,1400);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x02030a);scene.fog=new THREE.FogExp2(0x02030a,.0016);const camera=new THREE.PerspectiveCamera(50,1,.1,1400);
 function glow(col,op){const c=document.createElement("canvas");c.width=c.height=128;const x=c.getContext("2d"),g=x.createRadialGradient(64,64,0,64,64,64);
   const n=parseInt(col.slice(1),16),rgb=(n>>16&255)+","+(n>>8&255)+","+(n&255);
   g.addColorStop(0,"rgba("+rgb+",.5)");g.addColorStop(.28,"rgba("+rgb+",.16)");g.addColorStop(1,"rgba(0,0,0,0)");x.fillStyle=g;x.fillRect(0,0,128,128);
@@ -523,6 +533,7 @@ const clock=new THREE.Clock();
     r.l.style.transform=`translate(${(tmp.x*.5+.5)*innerWidth}px,${(-tmp.y*.5+.5)*innerHeight}px) translate(-50%,-100%)`;
     r.l.style.opacity=vis*(.3+.7*r.v)*(foc&&foc!==r&&foc!==r.par?.35:1);r.l.classList.toggle("on",r===hov||r===foc)});
   renderer.render(scene,camera);requestAnimationFrame(loop)})();
+window.__booted=true;clearTimeout(window.__bootTimer);
 setTimeout(()=>{const b=$("boot");b.style.opacity=0;setTimeout(()=>b.style.display="none",950)},700);
 </script>
 </body></html>
