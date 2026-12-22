@@ -3,10 +3,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gowtham.OS – Technical spheres</title>
 <meta name="description" content="Interactive 3D map of Gowtham Kumar's GitHub repositories as technical wireframe spheres clustered around a glowing profile core. Archived repos orbit their parent project. Hover, click to inspect, search, directory, or take a tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#02030a;--fg:#e9ecf2;--mut:#8d95a6;--acc:#5ad1ff;--cy:#ffd166;--line:rgba(255,255,255,.14);color-scheme:dark}
+:root{--bg:#02030a;--fg:#e9ecf2;--mut:#8d95a6;--acc:#5ad1ff;--cy:#ffd166;--line:rgba(255,255,255,.14);color-scheme:dark;--font-head:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--font-alt:"Manrope","Inter",system-ui,sans-serif;--font-future:"Sora","Geist",system-ui,sans-serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow:hidden}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font:400 13px/1.55 var(--font-body);overflow:hidden}
+h1,h2,h3{font-family:var(--font-head)}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 canvas:active{cursor:grabbing}
 .hud{position:fixed;left:0;right:0;top:0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;pointer-events:none;z-index:3}
@@ -46,6 +50,27 @@ button:hover,.btn:hover{border-color:var(--acc);color:var(--acc)}
 #boot{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.2em;z-index:6;transition:opacity .9s}
 #boot small{display:block;margin-top:10px;color:var(--mut);letter-spacing:.08em}
 @media (max-width:640px){#legend{display:none}input{margin-left:0;order:3;width:100%}#dir{top:calc(132px + env(safe-area-inset-top,0px))}}
+/* Typography: Geist headings · Inter body · Manrope labels/HUD · Sora futuristic accents */
+.brand{font-family:var(--font-head);font-weight:700;letter-spacing:.14em}
+.brand small{font-family:var(--font-alt);font-weight:500}
+#boot{font-family:var(--font-head);font-weight:600}
+#boot small{font-family:var(--font-alt);font-weight:500}
+#panel h2{font-family:var(--font-head);font-weight:600;letter-spacing:-.01em}
+#dir h3{font-family:var(--font-head);font-weight:600}
+input,button,.btn{font-family:var(--font-alt);font-weight:600}
+.lb{font-family:var(--font-alt);font-weight:600;letter-spacing:.01em}
+#tip{font-family:var(--font-alt);font-weight:600}
+#filters button{font-family:var(--font-alt);font-weight:700}
+#stats{font-family:var(--font-alt);font-weight:500}
+.chips span{font-family:var(--font-alt);font-weight:600}
+#dir button{font-family:var(--font-body);font-weight:500}
+#dir button small{font-family:var(--font-alt);font-weight:500}
+#panel,#legend{font-family:var(--font-body)}
+.kind{font-family:var(--font-future);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+.stats b,#stats b{font-family:var(--font-future);font-weight:700}
+#tldate{font-family:var(--font-future);font-weight:600}
+#timeline{font-family:var(--font-alt)}
+code,kbd{font-family:var(--font-mono)}
 </style></head>
 <body>
 <canvas id="c"></canvas><div id="labels"></div>
