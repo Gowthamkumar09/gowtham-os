@@ -91,10 +91,10 @@ code,kbd{font-family:var(--font-mono)}
 <div id="tip"></div>
 <div id="stats"></div>
 <div id="filters" role="group" aria-label="Filter repositories">
-<button data-f="all" class="on">All</button><button data-f="archived">Archived</button><button data-f="active">Active</button><button data-f="vyntrix">VYNTRIX-made</button><button data-f="repoforge">RepoForge-made</button><button data-f="heroes">Heroes</button>
+<button data-f="all" class="on">All</button><button data-f="archived">Archived</button><button data-f="active">Active</button><button data-f="vyntheryx">VYNTHERYX-made</button><button data-f="repoforge">RepoForge-made</button><button data-f="heroes">Heroes</button>
 </div>
 <div id="timeline"><button id="tlplay">▶ Play</button><input id="tlrange" type="range" min="0" max="100" value="100" aria-label="Timeline date"><span id="tldate"></span><button id="tlclose">✕</button></div>
-<div id="legend">Drag to orbit · scroll to zoom · click a sphere to inspect. Gold diamond = principal work. Wide ring = live demo. Sparks = stars. Dim small spheres = archived old versions. RepoForge-made repos orbit RepoForge; click VYNTRIX: its 25 agents orbit it. Open a generated repo: heading says who made it.</div>
+<div id="legend">Drag to orbit · scroll to zoom · click a sphere to inspect. Gold diamond = principal work. Wide ring = live demo. Sparks = stars. Dim small spheres = archived old versions. RepoForge-made repos orbit RepoForge; click VYNTHERYX: its 25 agents orbit it. Open a generated repo: heading says who made it.</div>
 <nav id="dir" aria-label="Repository directory"></nav>
 <aside id="panel" aria-live="polite">
   <div class="kind" id="pk"></div><h2 id="pn"></h2><div class="genbadge" id="pgen"></div>
@@ -117,15 +117,15 @@ window.addEventListener("error",function(){setTimeout(window.__bootFail,300)});
 <script>
 "use strict";
 var SNAPSHOT_DATE = "23 DEC 2026";
-var HEROES = ["VYNTRIX","CampusMuleGuard","Nexora-control-with-ai-bot","repoforge","ApplyPilot","opportunity-lab"];
+var HEROES = ["VYNTHERYX","CampusMuleGuard","Nexora-control-with-ai-bot","repoforge","ApplyPilot","opportunity-lab"];
 var REPOS = [
- {name:"VYNTRIX",display:"VYNTRIX",hero:"flagship",role:"the flagship world",
+ {name:"VYNTHERYX",display:"VYNTHERYX",hero:"flagship",role:"the flagship world",
   desc:"An autonomous AI software-engineering organisation: 25 specialist agents discover problems, generate code, test it, and ship verified commits every day — a self-improving multi-agent ecosystem with a live control centre.",
   feats:["Daily autonomous engineering and 6-hourly global discovery via GitHub Actions","Patch guardrails, per-agent evals, shared memory and test-gated shipping","Groq-first provider gateway, API auth, React control centre, optional app-repo publishing"],
   stack:["TypeScript","Fastify","React","SQLite","Groq API","GitHub Actions","Docker","Render"],
   lang:"TypeScript",stars:1,forks:1,updated:"2026-12-20",
   topics:["agent-orchestration","ai-agents","autonomous-ai","multi-agent-system","developer-tools"],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX",home:"https://vyntrix-r3ce.onrender.com",archived:0,created:"2026-12-19"},
+  url:"https://github.com/Gowthamkumar09/VYNTHERYX",home:"https://vyntrix-r3ce.onrender.com",archived:0,created:"2026-12-19"},
  {name:"Nexora-control-with-ai-bot",display:"NEXORA",hero:"signal",role:"the signal planet",
   desc:"An AI-powered remote laptop control system: an Android app talks to a FastAPI cloud server, Gemini turns natural language into structured commands, and only allowlisted commands ever reach the Windows laptop agent over WebSockets.",
   feats:["Real-time online/offline, battery, CPU and RAM monitoring","Allowlisted remote commands — lock, sleep, restart, screenshot, volume, media","AI laptop assistant with secure token-based authentication"],
@@ -170,10 +170,10 @@ var REPOS = [
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-17",topics:[],
   url:"https://github.com/Gowthamkumar09/Bug_Bot",home:null,archived:0,created:"2026-12-17"},
  {name:"darc-edge-video-accelerator",display:"DARC EDGE VIDEO ACCELERATOR",role:"new world",
-  desc:"Python library implementing Defect‑Adaptive Reanchoring Controller for video world models on edge devices. — Built autonomously by VYNTRIX",
+  desc:"Python library implementing Defect‑Adaptive Reanchoring Controller for video world models on edge devices. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-20",
   topics:["developer-tool", "python", "stdlib", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/darc-edge-video-accelerator",home:null,archived:0,created:"2026-12-20",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/darc-edge-video-accelerator",home:null,archived:0,created:"2026-12-20",generator:"VYNTHERYX"},
  {name:"spaced-recall-academy",display:"SPACED RECALL ACADEMY",role:"new world",
   desc:"Build an education platform for spaced-repetition flashcards and mastery progress analytics",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-21",
@@ -186,25 +186,25 @@ var REPOS = [
   topics:[],
   url:"https://github.com/Gowthamkumar09/CampusMuleGuard",home:null,archived:0,created:"2026-12-21"},
  {name:"solo-sdk",display:"SOLO SDK",role:"new world",
-  desc:"Python SDK for self‑supervised on‑policy reinforcement learning from offline trajectories. — Built autonomously by VYNTRIX",
+  desc:"Python SDK for self‑supervised on‑policy reinforcement learning from offline trajectories. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-21",
   topics:["automation-platform", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/solo-sdk",home:null,archived:0,created:"2026-12-21",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/solo-sdk",home:null,archived:0,created:"2026-12-21",generator:"VYNTHERYX"},
  {name:"aurorua-toolkit",display:"AURORUA TOOLKIT",role:"new world",
-  desc:"Python toolkit providing a modular harness for training vision‑language models as robot‑use agents with reflective fine‑tuning. — Built autonomously by VYNTRIX",
+  desc:"Python toolkit providing a modular harness for training vision‑language models as robot‑use agents with reflective fine‑tuning. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-22",
   topics:["developer-tool", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/aurorua-toolkit",home:null,archived:0,created:"2026-12-22",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/aurorua-toolkit",home:null,archived:0,created:"2026-12-22",generator:"VYNTHERYX"},
  {name:"fleet-asset-registry",display:"FLEET ASSET REGISTRY",role:"new world",
   desc:"Build an inventory and asset management system with department allocation and maintenance tracking",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-22",
   topics:[],
   url:"https://github.com/Gowthamkumar09/fleet-asset-registry",home:null,archived:0,created:"2026-12-22",generator:"RepoForge"},
  {name:"repeatmem-scope-aware-retrieval",display:"REPEATMEM SCOPE AWARE RETRIEVAL",role:"new world",
-  desc:"A lightweight Python SDK that enables scope‑aware retrieval from an in‑memory store, giving developers a simple API to add items with a scope tag and query for all items that belong to a given scope. It balances coverage and compute by avoiding full‑scan of unrelated scopes. — Built autonomously by VYNTRIX",
+  desc:"A lightweight Python SDK that enables scope‑aware retrieval from an in‑memory store, giving developers a simple API to add items with a scope tag and query for all items that belong to a given scope. It balances coverage and compute by avoiding full‑scan of unrelated scopes. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-22",
   topics:["developer-tool", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval",home:null,archived:0,created:"2026-12-22",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval",home:null,archived:0,created:"2026-12-22",generator:"VYNTHERYX"},
  {name:"laptop-control-and-tracking-system",display:"LAPTOP CONTROL AND TRACKING SYSTEM",role:"new world",
   desc:"Remote Laptop Control and Tracking System developed using Python. Allows smartphone-based control, monitoring, and tracking of a laptop through secure network communication.",
   feats:[],stack:["Python"],lang:"Python",stars:3,forks:0,updated:"2026-12-21",
@@ -230,51 +230,51 @@ var REPOS = [
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-21",
   topics:[],
   url:"https://github.com/Gowthamkumar09/ai-resume-architect",home:null,archived:1,created:"2026-12-19",generator:"RepoForge"},
- {name:"VYNTRIX-Research-Agent",display:"VYNTRIX RESEARCH AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/research-agent] Research Agent maintained in main VYNTRIX monorepo.",
+ {name:"VYNTRIX-Research-Agent",display:"VYNTHERYX RESEARCH AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/research-agent] Research Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Research-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Software-Architect",display:"VYNTRIX SOFTWARE ARCHITECT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/software-architect] Software Architect Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Research-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Software-Architect",display:"VYNTHERYX SOFTWARE ARCHITECT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/software-architect] Software Architect Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Software-Architect",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Frontend-Agent",display:"VYNTRIX FRONTEND AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/frontend-agent] Frontend Developer Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Software-Architect",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Frontend-Agent",display:"VYNTHERYX FRONTEND AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/frontend-agent] Frontend Developer Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Frontend-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Backend-Agent",display:"VYNTRIX BACKEND AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/backend-agent] Backend Developer Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Frontend-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Backend-Agent",display:"VYNTHERYX BACKEND AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/backend-agent] Backend Developer Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Backend-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Database-Agent",display:"VYNTRIX DATABASE AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/database-engineer] Database Engineer Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Backend-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Database-Agent",display:"VYNTHERYX DATABASE AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/database-engineer] Database Engineer Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Database-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Testing-Agent",display:"VYNTRIX TESTING AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/testing-agent] Testing Engineer Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Database-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Testing-Agent",display:"VYNTHERYX TESTING AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/testing-agent] Testing Engineer Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Testing-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Debugging-Agent",display:"VYNTRIX DEBUGGING AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/debugging-agent] Debugging Engineer Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Testing-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Debugging-Agent",display:"VYNTHERYX DEBUGGING AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/debugging-agent] Debugging Engineer Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Debugging-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
- {name:"VYNTRIX-Documentation-Agent",display:"VYNTRIX DOCUMENTATION AGENT",role:"new world",
-  desc:"[Consolidated into Gowthamkumar09/VYNTRIX/agents/documentation-agent] Documentation Agent maintained in main VYNTRIX monorepo.",
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Debugging-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
+ {name:"VYNTRIX-Documentation-Agent",display:"VYNTHERYX DOCUMENTATION AGENT",role:"new world",
+  desc:"[Consolidated into Gowthamkumar09/VYNTHERYX/agents/documentation-agent] Documentation Agent maintained in main VYNTHERYX monorepo.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-19",
   topics:[],
-  url:"https://github.com/Gowthamkumar09/VYNTRIX-Documentation-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/VYNTRIX-Documentation-Agent",home:null,archived:1,created:"2026-12-19",generator:"VYNTHERYX"},
  {name:"accelerating-video-world-models-edge-darc",display:"ACCELERATING VIDEO WORLD MODELS EDGE DARC",role:"new world",
-  desc:"Python library exposing the Defect‑Adaptive Reanchoring Controller (DARC) to speed up video world‑model inference on edge devices. — Built autonomously by VYNTRIX",
+  desc:"Python library exposing the Defect‑Adaptive Reanchoring Controller (DARC) to speed up video world‑model inference on edge devices. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-21",
   topics:["developer-tool", "python", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc",home:null,archived:1,created:"2026-12-20",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc",home:null,archived:1,created:"2026-12-20",generator:"VYNTHERYX"},
  {name:"gowtham-os",display:"GOWTHAM OS",role:"new world",
   desc:"A new world in the ecosystem — freshly shipped, details landing soon.",
   feats:[],stack:["HTML"],lang:"HTML",stars:0,forks:0,updated:"2026-12-20",
@@ -286,40 +286,40 @@ var REPOS = [
   topics:[],
   url:"https://github.com/Gowthamkumar09/Gowthamkumar09",home:null,archived:0,created:"2026-12-20"},
  {name:"solo-self-supervised-on-policy-rl",display:"SOLO SELF SUPERVISED ON POLICY RL",role:"new world",
-  desc:"A lightweight Python toolkit that turns offline LLM interaction logs into self‑supervised prediction tasks, enabling on‑policy reinforcement learning without building simulators. — Built autonomously by VYNTRIX",
+  desc:"A lightweight Python toolkit that turns offline LLM interaction logs into self‑supervised prediction tasks, enabling on‑policy reinforcement learning without building simulators. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-21",
   topics:["developer-tool", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/solo-self-supervised-on-policy-rl",home:null,archived:1,created:"2026-12-21",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/solo-self-supervised-on-policy-rl",home:null,archived:1,created:"2026-12-21",generator:"VYNTHERYX"},
  {name:"solo-self-supervised-onpolicy-rl",display:"SOLO SELF SUPERVISED ONPOLICY RL",role:"new world",
-  desc:"A lightweight pure‑Python library that turns offline interaction logs into self‑supervised prediction tasks and trains a simple on‑policy RL agent without any external dependencies. — Built autonomously by VYNTRIX",
+  desc:"A lightweight pure‑Python library that turns offline interaction logs into self‑supervised prediction tasks and trains a simple on‑policy RL agent without any external dependencies. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-22",
   topics:["developer-tool", "python", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl",home:null,archived:1,created:"2026-12-21",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl",home:null,archived:1,created:"2026-12-21",generator:"VYNTHERYX"},
  {name:"COLLEGE_COMPLAINTS_BOX",display:"COLLEGE_COMPLAINTS_BOX",role:"new world",
   desc:"It can useful for all staff and also mainly students of the college. It can resolve the problem in smart way. And some of them are affeered by the tell complaints it can help a lot to them.",
   feats:[],stack:["JavaScript"],lang:"JavaScript",stars:0,forks:0,updated:"2026-12-20",
   topics:[],
   url:"https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX",home:null,archived:0,created:"2026-12-20"},
  {name:"stridekv-sdk",display:"STRIDEKV SDK",role:"new world",
-  desc:"A lightweight Python SDK that simulates adaptive KV‑cache reuse for long‑context decoding, letting developers experiment with cache‑working‑set strategies without external dependencies. — Built autonomously by VYNTRIX",
+  desc:"A lightweight Python SDK that simulates adaptive KV‑cache reuse for long‑context decoding, letting developers experiment with cache‑working‑set strategies without external dependencies. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-22",
   topics:["automation-platform", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/stridekv-sdk",home:null,archived:0,created:"2026-12-22",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/stridekv-sdk",home:null,archived:0,created:"2026-12-22",generator:"VYNTHERYX"},
  {name:"stridekv-python-sdk",display:"STRIDEKV PYTHON SDK",role:"new world",
-  desc:"Python SDK for adaptive KV‑cache reuse in long‑context decoding. — Built autonomously by VYNTRIX",
+  desc:"Python SDK for adaptive KV‑cache reuse in long‑context decoding. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-22",
   topics:["automation-platform", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/stridekv-python-sdk",home:null,archived:0,created:"2026-12-22",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/stridekv-python-sdk",home:null,archived:0,created:"2026-12-22",generator:"VYNTHERYX"},
  {name:"build-your-own-x",display:"BUILD YOUR OWN X",role:"new world",
   desc:"Master programming by recreating your favorite technologies from scratch.",
   feats:[],stack:["Code"],lang:"Code",stars:0,forks:0,updated:"2026-12-23",
   topics:[],
   url:"https://github.com/Gowthamkumar09/build-your-own-x",home:"https://codecrafters.io",archived:0,created:"2026-12-23"},
  {name:"demographic-bias-t2i-evaluator",display:"DEMOGRAPHIC BIAS T2I EVALUATOR",role:"new world",
-  desc:"A lightweight Python library that lets developers register any text‑to‑image model and compute simple demographic bias metrics (e.g., gender representation) over a set of prompts. — Built autonomously by VYNTRIX",
+  desc:"A lightweight Python library that lets developers register any text‑to‑image model and compute simple demographic bias metrics (e.g., gender representation) over a set of prompts. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-23",
   topics:["developer-tool", "python", "stdlib", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/demographic-bias-t2i-evaluator",home:null,archived:0,created:"2026-12-23",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/demographic-bias-t2i-evaluator",home:null,archived:0,created:"2026-12-23",generator:"VYNTHERYX"},
  {name:"Python",display:"PYTHON",role:"new world",
   desc:"All Algorithms implemented in Python",
   feats:[],stack:["Code"],lang:"Code",stars:0,forks:0,updated:"2026-12-23",
@@ -331,10 +331,10 @@ var REPOS = [
   topics:[],
   url:"https://github.com/Gowthamkumar09/public-apis",home:"https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",archived:0,created:"2026-12-23"},
  {name:"demographic-bias-auditor",display:"DEMOGRAPHIC BIAS AUDITOR",role:"new world",
-  desc:"CLI tool to compute demographic bias scores for occupations from provided demographic counts. — Built autonomously by VYNTRIX",
+  desc:"CLI tool to compute demographic bias scores for occupations from provided demographic counts. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-23",
   topics:["automation-platform", "python-3-11", "standard-library", "vyntrix-generated"],
-  url:"https://github.com/Gowthamkumar09/demographic-bias-auditor",home:null,archived:0,created:"2026-12-23",generator:"VYNTRIX"},
+  url:"https://github.com/Gowthamkumar09/demographic-bias-auditor",home:null,archived:0,created:"2026-12-23",generator:"VYNTHERYX"},
  {name:"free-programming-books",display:"FREE PROGRAMMING BOOKS",role:"new world",
   desc:":books: Freely available programming books",
   feats:[],stack:["Code"],lang:"Code",stars:0,forks:0,updated:"2026-12-23",
@@ -343,18 +343,18 @@ var REPOS = [
 ];
 const PROFILE="https://github.com/Gowthamkumar09",GH=PROFILE+"/";
 const GROUPS=["Agents and automation","Remote control and security","Products","Labs and experiments"];
-const GROUP_OF={"VYNTRIX":0,"repoforge":0,"nexus-multi-agent-watch":0,"Bug_Bot":0,"solo-sdk":0,"aurorua-toolkit":0,"fleet-asset-registry":0,"repeatmem-scope-aware-retrieval":0,"darc-edge-video-accelerator":0,"project-ai":0,
+const GROUP_OF={"VYNTHERYX":0,"repoforge":0,"nexus-multi-agent-watch":0,"Bug_Bot":0,"solo-sdk":0,"aurorua-toolkit":0,"fleet-asset-registry":0,"repeatmem-scope-aware-retrieval":0,"darc-edge-video-accelerator":0,"project-ai":0,
 "Nexora-control-with-ai-bot":1,"CampusMuleGuard":1,
 "ApplyPilot":2,"opportunity-lab":2,"expense-pulse-manager":2,"spaced-recall-academy":2,"COLLEGE_COMPLAINTS_BOX":2,"gowtham-os":2,
 "spark-http-mesh":3,"LeetCode-Solutions":3,"python-mastery-90-days":3,"Gowthamkumar09":3};
 const REPOFORGE_MADE=["expense-pulse-manager","spaced-recall-academy","fleet-asset-registry","ai-resume-architect","nexus-multi-agent-watch","spark-http-mesh","nexus-multi-agent-cli"];
-const VYNTRIX_MADE=["solo-sdk","darc-edge-video-accelerator","aurorua-toolkit","repeatmem-scope-aware-retrieval","accelerating-video-world-models-edge-darc","solo-self-supervised-on-policy-rl","solo-self-supervised-onpolicy-rl"];
+const VYNTHERYX_MADE=["solo-sdk","darc-edge-video-accelerator","aurorua-toolkit","repeatmem-scope-aware-retrieval","accelerating-video-world-models-edge-darc","solo-self-supervised-on-policy-rl","solo-self-supervised-onpolicy-rl"];
 const PARENT_OF={"resume-agent":"ApplyPilot","ai-resume-architect":"ApplyPilot","laptop-control-and-tracking-system":"Nexora-control-with-ai-bot",
 "accelerating-video-world-models-edge-darc":"darc-edge-video-accelerator","nexus-multi-agent-cli":"nexus-multi-agent-watch",
 "opportunity-lab-itch-feed":"opportunity-lab","solo-self-supervised-on-policy-rl":"solo-sdk","solo-self-supervised-onpolicy-rl":"solo-sdk",
-"VYNTRIX-Research-Agent":"VYNTRIX","VYNTRIX-Software-Architect":"VYNTRIX","VYNTRIX-Frontend-Agent":"VYNTRIX","VYNTRIX-Backend-Agent":"VYNTRIX",
-"VYNTRIX-Database-Agent":"VYNTRIX","VYNTRIX-Testing-Agent":"VYNTRIX","VYNTRIX-Debugging-Agent":"VYNTRIX","VYNTRIX-Documentation-Agent":"VYNTRIX"};
-const KB={"VYNTRIX":720,"Nexora-control-with-ai-bot":434,"repoforge":43,"ApplyPilot":2048,"opportunity-lab":1524,"CampusMuleGuard":220,"gowtham-os":90};
+"VYNTRIX-Research-Agent":"VYNTHERYX","VYNTRIX-Software-Architect":"VYNTHERYX","VYNTRIX-Frontend-Agent":"VYNTHERYX","VYNTRIX-Backend-Agent":"VYNTHERYX",
+"VYNTRIX-Database-Agent":"VYNTHERYX","VYNTRIX-Testing-Agent":"VYNTHERYX","VYNTRIX-Debugging-Agent":"VYNTHERYX","VYNTRIX-Documentation-Agent":"VYNTHERYX"};
+const KB={"VYNTHERYX":720,"Nexora-control-with-ai-bot":434,"repoforge":43,"ApplyPilot":2048,"opportunity-lab":1524,"CampusMuleGuard":220,"gowtham-os":90};
 function hash(s){let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h}
 const byName={}; REPOS.forEach(r=>byName[r.name]=r);
 const R=REPOS.map(r=>{
@@ -366,24 +366,24 @@ const R=REPOS.map(r=>{
     ar:r.feats||[],lang:r.lang||"Code",langs:{[r.lang||"Code"]:100},topics:r.topics||[],
     url:r.url||GH+r.name,parentName:PARENT_OF[r.name]||null,role:r.role||"",created:r.created||r.updated||"",
     generator:r.generator||(((r.topics||[]).includes("repoforge-generated")||/created by RepoForge|generated by RepoForge|generated autonomously by RepoForge/i.test(r.desc||"")||REPOFORGE_MADE.includes(r.name))?"RepoForge":
-      ((r.topics||[]).includes("vyntrix-generated")||/built autonomously by VYNTRIX|created by VYNTRIX|generated by VYNTRIX/i.test(r.desc||"")||VYNTRIX_MADE.includes(r.name)||r.name.startsWith("VYNTRIX-"))?"VYNTRIX":null)};
+      (((r.topics||[]).includes("vyntrix-generated")||(r.topics||[]).includes("vyntheryx-generated"))||/built autonomously by (VYNTHERYX|VYNTRIX)|created by (VYNTHERYX|VYNTRIX)|generated by (VYNTHERYX|VYNTRIX)/i.test(r.desc||"")||VYNTHERYX_MADE.includes(r.name)||(r.name.startsWith("VYNTHERYX-")||r.name.startsWith("VYNTRIX-")))?"VYNTHERYX":null)};
 });
 const RBY={}; R.forEach(r=>RBY[r.name]=r);
-R.forEach(r=>{r.vyntrixMade=r.generator==="VYNTRIX"?1:0;r.repoforgeMade=r.generator==="RepoForge"?1:0;
+R.forEach(r=>{r.vyntheryxMade=r.generator==="VYNTHERYX"?1:0;r.repoforgeMade=r.generator==="RepoForge"?1:0;
   if(r.parentName&&RBY[r.parentName])r.rep=RBY[r.parentName];
   /* RepoForge-made repos orbit RepoForge; archived others orbit current version */
   const orbitName=r.generator==="RepoForge"?"repoforge":r.parentName;
   if(orbitName&&RBY[orbitName]&&orbitName!==r.name)r.par=RBY[orbitName]});
-/* VYNTRIX 25 agents: 8 have archived standalone repos, rest live in VYNTRIX/agents */
+/* VYNTHERYX 25 agents: 8 have archived standalone repos, rest live in VYNTHERYX/agents */
 const AGENT_NAMES=["AI/ML Engineer","Backend","C","C++","Database","Debugging","Dependency Management","Deployment","DevOps","Documentation","Frontend","Generative AI","GitHub","Idea Intelligence","Java","JavaScript","Performance","Product Strategist","Python","Quality Monitoring","Release Management","Research","Security","Software Architect","Testing"];
 const AGENT_REPO={"Backend":"VYNTRIX-Backend-Agent","Database":"VYNTRIX-Database-Agent","Debugging":"VYNTRIX-Debugging-Agent","Documentation":"VYNTRIX-Documentation-Agent","Frontend":"VYNTRIX-Frontend-Agent","Research":"VYNTRIX-Research-Agent","Software Architect":"VYNTRIX-Software-Architect","Testing":"VYNTRIX-Testing-Agent"};
-const VX=RBY["VYNTRIX"];
+const VX=RBY["VYNTHERYX"];
 const AGENTS=AGENT_NAMES.map((n,i)=>{
   const repoName=AGENT_REPO[n], repo=repoName?RBY[repoName]:null;
   if(repo){repo.par=VX;repo.agent=n;repo.i=i;return repo}
   const a={name:n+" Agent",display:n,agent:n,i,gp:0,kb:3,st:0,fk:0,push:VX?VX.push:"",arch:0,isAgent:1,
-    d:"One of VYNTRIX's 25 specialist agents ("+n+"), maintained inside VYNTRIX/agents. Click VYNTRIX to see all 25 orbiting it.",
-    tech:["VYNTRIX agent"],ar:[],created:VX?VX.created:"",vyntrixMade:1,generator:"VYNTRIX",lang:"JavaScript",langs:{JavaScript:100},topics:[],url:GH+"VYNTRIX",par:VX};
+    d:"One of VYNTHERYX's 25 specialist agents ("+n+"), maintained inside VYNTHERYX/agents. Click VYNTHERYX to see all 25 orbiting it.",
+    tech:["VYNTHERYX agent"],ar:[],created:VX?VX.created:"",vyntheryxMade:1,generator:"VYNTHERYX",lang:"JavaScript",langs:{JavaScript:100},topics:[],url:GH+"VYNTHERYX",par:VX};
   R.push(a);return a;
 });
 const LC={TypeScript:0x3b82f6,JavaScript:0xf5c518,Python:0x35c48a,CSS:0xa855f7,HTML:0xff7a3d,Java:0xe76f51,"C++":0x9b5de5,C:0x8d99ae,"Jupyter Notebook":0xff9f40};
@@ -432,7 +432,7 @@ function build(r,core){
   const hit=new THREE.Mesh(new THREE.SphereGeometry(Math.max(r.rad*1.6,2.0),8,8),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}));hit.userData.r=r;g.add(vis,hit);
   r.g=g;r.vis=vis;r.mats=mats;hits.push(hit);return g}
 const PR={name:"Gowtham Kumar",display:"Gowtham Kumar",lang:"GitHub profile",langs:{TypeScript:40,Python:35,JavaScript:25},col:0x9fd8ff,rad:5,b:1,v:1,t:1,kb:0,isCore:1,days:0,push:"",url:PROFILE,pin:0,arch:0,
-  d:REPOS.length+" public repositories ("+archCount+" archived old versions, kept for history). Principal works: VYNTRIX, CampusMuleGuard, Nexora, RepoForge, ApplyPilot, Opportunity Lab.",
+  d:REPOS.length+" public repositories ("+archCount+" archived old versions, kept for history). Principal works: VYNTHERYX, CampusMuleGuard, Nexora, RepoForge, ApplyPilot, Opportunity Lab.",
   tech:HEROES,ar:[],st:R.reduce((s,r)=>s+(r.st||0),0),fk:R.reduce((s,r)=>s+(r.fk||0),0)};
 scene.add(build(PR,true));
 const o2=new THREE.LineSegments(new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(7.2,1)),new THREE.LineBasicMaterial({color:0x9fd8ff,transparent:true,opacity:.16}));PR.vis.add(o2);PR.o2=o2;
@@ -443,7 +443,7 @@ GROUPS.forEach((n,gi)=>{
   const pts=[];for(let i=0;i<=128;i++){const a=i/128*6.283;pts.push(new V3(Math.cos(a)*RAD[gi],0,Math.sin(a)*RAD[gi]))}
   tilt.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:0x3a5078,transparent:true,opacity:.24})));
   const m=R.filter(r=>r.gp===gi&&!r.par);m.forEach((r,i)=>{const a=i/Math.max(m.length,1)*6.283+gi*.7,g=build(r);g.position.set(Math.cos(a)*RAD[gi],0,Math.sin(a)*RAD[gi]);piv.add(g)})});
-/* satellites orbit parent: RepoForge-made -> RepoForge, agents -> VYNTRIX, archived -> current version */
+/* satellites orbit parent: RepoForge-made -> RepoForge, agents -> VYNTHERYX, archived -> current version */
 const satPivs=[];
 R.filter(r=>r.par).forEach(r=>{
   if(!r.par._sat){const p0=new THREE.Group(),sv=new THREE.Group();p0.rotation.x=.5;p0.add(sv);r.par.g.add(p0);r.par._sat=sv;r.par._satList=[];satPivs.push(sv)}
@@ -470,7 +470,7 @@ const TOUR=["Gowtham Kumar"].concat(HEROES).map(n=>ALL.find(r=>r.name===n)).filt
 function replacement(r){return r.arch&&r.rep?r.rep:null}
 function fill(r){
   const rep=replacement(r);
-  $("pk").textContent=[r.lang,r.agent?"VYNTRIX agent":(r.gp!=null?GROUPS[r.gp]:""),r.pin?"Principal work":"",r.arch?"Archived — old version":""].filter(Boolean).join(" · ");
+  $("pk").textContent=[r.lang,r.agent?"VYNTHERYX agent":(r.gp!=null?GROUPS[r.gp]:""),r.pin?"Principal work":"",r.arch?"Archived — old version":""].filter(Boolean).join(" · ");
   $("pn").textContent=r.agent?r.agent+" Agent":r.name;
   const gb=$("pgen");gb.textContent=r.generator?"🤖 Made by "+r.generator:"";gb.classList.toggle("on",!!r.generator);
   $("pd").textContent=r.d+(rep?" Archived because this is the old version — current version: "+rep.name+".":"");
@@ -495,7 +495,7 @@ function applyVis(){
     let show=true;
     if(filterMode==="active")show=!r.arch;
     else if(filterMode==="archived")show=!!r.arch;
-    else if(filterMode==="vyntrix")show=!!r.vyntrixMade||r===VX;
+    else if(filterMode==="vyntheryx")show=!!r.vyntheryxMade||r===VX;
     else if(filterMode==="repoforge")show=!!r.repoforgeMade||r.name==="repoforge";
     else if(filterMode==="heroes")show=!!r.pin;
     if(recruiter)show=!!r.pin;
@@ -507,7 +507,7 @@ function applyVis(){
 document.querySelectorAll("#filters button").forEach(b=>b.onclick=()=>{
   filterMode=b.dataset.f;recruiter=false;$("recruiter").textContent="Recruiter mode";
   document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("on",x===b));applyVis()});
-$("recruiter").onclick=()=>{recruiter=!recruiter;$("recruiter").textContent=recruiter?"Exit recruiter mode":"Recruiter mode";applyVis();if(recruiter&&RBY["VYNTRIX"])focus(RBY["VYNTRIX"])};
+$("recruiter").onclick=()=>{recruiter=!recruiter;$("recruiter").textContent=recruiter?"Exit recruiter mode":"Recruiter mode";applyVis();if(recruiter&&RBY["VYNTHERYX"])focus(RBY["VYNTHERYX"])};
 /* timeline by creation date */
 const tlDates=[...new Set(R.map(r=>r.created).filter(Boolean))].sort();
 let tlTimer=null;
@@ -531,7 +531,7 @@ function buildDir(filter){
   add("PRINCIPAL WORKS",HEROES.map(n=>RBY[n]).filter(Boolean));
   add("ALL ACTIVE REPOSITORIES",R.filter(r=>!r.arch&&!r.isAgent&&!HEROES.includes(r.name)));
   add("ARCHIVED — OLD VERSIONS",R.filter(r=>r.arch));
-  add("VYNTRIX 25 AGENTS",AGENTS);
+  add("VYNTHERYX 25 AGENTS",AGENTS);
 }
 $("dirbtn").onclick=()=>{buildDir(q.value.trim());dir.classList.toggle("open")};
 const ray=new THREE.Raycaster(),ptr=new THREE.Vector2();

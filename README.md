@@ -6,7 +6,7 @@
 
 43 projects as glowing worlds — every public repository, active and archived.
 Technical wireframe spheres clustered around a glowing profile core. Drag to orbit, scroll to zoom, click any sphere to inspect it.
-Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see what it does.
+Click **VYNTHERYX** and its 25 AI agents orbit around it — click an agent to see what it does.
 
 **[Live Website](https://gowthamkumar09.github.io/gowtham-os/)** ·
 **[Use This Template](https://github.com/Gowthamkumar09/gowtham-os/generate)** ·
@@ -21,12 +21,12 @@ Click **VYNTRIX** and its 25 AI agents orbit around it — click an agent to see
 Most portfolios are a list. This one is a place.
 
 Every project is a glowing wireframe planet floating in dark space, connected
-by light threads to a bright core. Principal works — VYNTRIX, CampusMuleGuard, Nexora, RepoForge,
+by light threads to a bright core. Principal works — VYNTHERYX, CampusMuleGuard, Nexora, RepoForge,
 ApplyPilot, Opportunity Lab — are the larger worlds. The rest complete the ecosystem.
 
 Archived repositories stay in the ecosystem as smaller, dim spheres orbiting
 their current version, labelled **"Archived — old version"** with a link to the
-replacement (e.g. resume-agent → ApplyPilot, VYNTRIX agent repos → VYNTRIX).
+replacement (e.g. resume-agent → ApplyPilot, VYNTHERYX agent repos → VYNTHERYX).
 This ecosystem auto-syncs daily at 07:00 IST: new repos become new worlds,
 archived repos are kept and marked, only deleted repos leave.
 
@@ -35,12 +35,12 @@ archived repos are kept and marked, only deleted repos leave.
 | 360° view | Drag to rotate completely around the ecosystem |
 | Zoom | Scroll or pinch to fly closer |
 | Click a project | Camera flies to it, dossier opens: purpose, flow, stack, links |
-| Click VYNTRIX | All 25 agents appear, rotating around it on orbit rings |
+| Click VYNTHERYX | All 25 agents appear, rotating around it on orbit rings |
 | Click an agent | Panel explains that agent's job in plain language |
 | Directory | Every repository: principal, active, archived old versions, 25 agents |
 | Guided tour | Automatic flight through the principal works |
-| Filters | All / Active / Archived / VYNTRIX-made / RepoForge-made / Heroes |
-| Generator orbit | RepoForge-made repos orbit RepoForge; opening a generated repo shows “Made by RepoForge” / “Made by VYNTRIX” in its heading |
+| Filters | All / Active / Archived / VYNTHERYX-made / RepoForge-made / Heroes |
+| Generator orbit | RepoForge-made repos orbit RepoForge; opening a generated repo shows “Made by RepoForge” / “Made by VYNTHERYX” in its heading |
 | Old → new lines | Glowing line from each archived old version to its current version |
 | Live stats HUD | Repo counts, stars, contributions snapshot, last sync date |
 | Timeline | Play repositories appearing by creation date |
@@ -100,11 +100,11 @@ The recipe, if you want to understand every layer:
 4. **Camera** — Full 360° drag orbit with smooth inertia, vertical tilt,
    pinch/scroll zoom. Labels always face you and stay readable.
 5. **Interaction** — Click a project: camera flies to it, dossier opens.
-   VYNTRIX is special: its 25 agents orbit it as moons, colour-coded
+   VYNTHERYX is special: its 25 agents orbit it as moons, colour-coded
    Think / Build / Verify / Ship; clicking an agent explains its role.
 6. **Data** — Curated project dossiers are baked into the page; a GitHub
    Actions sync (`scripts/update_repos.py`, daily 07:00 IST) adds new active
-   repos as worlds (archived kept, marked old version), preserves generator (RepoForge/VYNTRIX-made) fields, and refreshes stars and dates.
+   repos as worlds (archived kept, marked old version), preserves generator (RepoForge/VYNTHERYX-made) fields, and refreshes stars and dates.
 7. **Ship** — One self-contained `index.html` on GitHub Pages.
 
 ## Show it on your GitHub profile
@@ -173,40 +173,40 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 | [spark-http-mesh](https://github.com/Gowthamkumar09/spark-http-mesh) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-18 |
 | [repoforge](https://github.com/Gowthamkumar09/repoforge) | JavaScript | Active · Made by RepoForge | 1 | 2026-12-19 |
 | [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-18 |
-| [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) | TypeScript | Active | 1 | 2026-12-20 |
+| [VYNTHERYX](https://github.com/Gowthamkumar09/VYNTHERYX) | TypeScript | Active | 1 | 2026-12-20 |
 | [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-19 |
 | [COLLEGE_COMPLAINTS_BOX](https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX) | JavaScript | Active | 0 | 2026-12-20 |
 | [gowtham-os](https://github.com/Gowthamkumar09/gowtham-os) | HTML | Active | 0 | 2026-12-20 |
 | [Gowthamkumar09](https://github.com/Gowthamkumar09/Gowthamkumar09) | Python | Active | 0 | 2026-12-20 |
-| [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | Active · Made by VYNTRIX | 0 | 2026-12-20 |
+| [darc-edge-video-accelerator](https://github.com/Gowthamkumar09/darc-edge-video-accelerator) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-20 |
 | [spaced-recall-academy](https://github.com/Gowthamkumar09/spaced-recall-academy) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-21 |
 | [CampusMuleGuard](https://github.com/Gowthamkumar09/CampusMuleGuard) | Java | Active | 0 | 2026-12-21 |
-| [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk) | Python | Active · Made by VYNTRIX | 0 | 2026-12-21 |
-| [aurorua-toolkit](https://github.com/Gowthamkumar09/aurorua-toolkit) | Python | Active · Made by VYNTRIX | 0 | 2026-12-22 |
+| [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-21 |
+| [aurorua-toolkit](https://github.com/Gowthamkumar09/aurorua-toolkit) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-22 |
 | [fleet-asset-registry](https://github.com/Gowthamkumar09/fleet-asset-registry) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-22 |
-| [repeatmem-scope-aware-retrieval](https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval) | Python | Active · Made by VYNTRIX | 0 | 2026-12-22 |
-| [stridekv-sdk](https://github.com/Gowthamkumar09/stridekv-sdk) | Python | Active · Made by VYNTRIX | 0 | 2026-12-22 |
-| [stridekv-python-sdk](https://github.com/Gowthamkumar09/stridekv-python-sdk) | Python | Active · Made by VYNTRIX | 0 | 2026-12-22 |
+| [repeatmem-scope-aware-retrieval](https://github.com/Gowthamkumar09/repeatmem-scope-aware-retrieval) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-22 |
+| [stridekv-sdk](https://github.com/Gowthamkumar09/stridekv-sdk) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-22 |
+| [stridekv-python-sdk](https://github.com/Gowthamkumar09/stridekv-python-sdk) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-22 |
 | [build-your-own-x](https://github.com/Gowthamkumar09/build-your-own-x) | — | Active | 0 | 2026-12-23 |
-| [demographic-bias-t2i-evaluator](https://github.com/Gowthamkumar09/demographic-bias-t2i-evaluator) | Python | Active · Made by VYNTRIX | 0 | 2026-12-23 |
+| [demographic-bias-t2i-evaluator](https://github.com/Gowthamkumar09/demographic-bias-t2i-evaluator) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-23 |
 | [Python](https://github.com/Gowthamkumar09/Python) | — | Active | 0 | 2026-12-23 |
 | [public-apis](https://github.com/Gowthamkumar09/public-apis) | — | Active | 0 | 2026-12-23 |
-| [demographic-bias-auditor](https://github.com/Gowthamkumar09/demographic-bias-auditor) | Python | Active · Made by VYNTRIX | 0 | 2026-12-23 |
+| [demographic-bias-auditor](https://github.com/Gowthamkumar09/demographic-bias-auditor) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-23 |
 | [free-programming-books](https://github.com/Gowthamkumar09/free-programming-books) | — | Active | 0 | 2026-12-23 |
 | [laptop-control-and-tracking-system](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Python | Archived — old version | 3 | 2026-12-21 |
 | [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed) | HTML | Archived — old version | 0 | 2026-12-21 |
 | [resume-agent](https://github.com/Gowthamkumar09/resume-agent) | Python | Archived — old version | 3 | 2026-12-21 |
 | [nexus-multi-agent-cli](https://github.com/Gowthamkumar09/nexus-multi-agent-cli) | JavaScript | Archived — old version · Made by RepoForge | 0 | 2026-12-21 |
 | [ai-resume-architect](https://github.com/Gowthamkumar09/ai-resume-architect) | JavaScript | Archived — old version · Made by RepoForge | 0 | 2026-12-21 |
-| [VYNTRIX-Research-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Research-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Software-Architect](https://github.com/Gowthamkumar09/VYNTRIX-Software-Architect) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Frontend-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Frontend-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Backend-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Backend-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Database-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Database-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Testing-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Testing-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Debugging-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Debugging-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [VYNTRIX-Documentation-Agent](https://github.com/Gowthamkumar09/VYNTRIX-Documentation-Agent) | JavaScript | Archived — old version · Made by VYNTRIX | 0 | 2026-12-19 |
-| [accelerating-video-world-models-edge-darc](https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc) | Python | Archived — old version · Made by VYNTRIX | 0 | 2026-12-21 |
-| [solo-self-supervised-on-policy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-on-policy-rl) | Python | Archived — old version · Made by VYNTRIX | 0 | 2026-12-21 |
-| [solo-self-supervised-onpolicy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl) | Python | Archived — old version · Made by VYNTRIX | 0 | 2026-12-22 |
+| [VYNTHERYX-Research-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Research-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Software-Architect](https://github.com/Gowthamkumar09/VYNTHERYX-Software-Architect) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Frontend-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Frontend-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Backend-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Backend-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Database-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Database-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Testing-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Testing-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Debugging-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Debugging-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [VYNTHERYX-Documentation-Agent](https://github.com/Gowthamkumar09/VYNTHERYX-Documentation-Agent) | JavaScript | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-19 |
+| [accelerating-video-world-models-edge-darc](https://github.com/Gowthamkumar09/accelerating-video-world-models-edge-darc) | Python | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-21 |
+| [solo-self-supervised-on-policy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-on-policy-rl) | Python | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-21 |
+| [solo-self-supervised-onpolicy-rl](https://github.com/Gowthamkumar09/solo-self-supervised-onpolicy-rl) | Python | Archived — old version · Made by VYNTHERYX | 0 | 2026-12-22 |
 <!-- REPOS:END -->
