@@ -116,14 +116,14 @@ window.addEventListener("error",function(){setTimeout(window.__bootFail,300)});
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 "use strict";
-var SNAPSHOT_DATE = "24 DEC 2026";
+var SNAPSHOT_DATE = "25 DEC 2026";
 var HEROES = ["VYNTHERYX","CampusMuleGuard","Nexora-control-with-ai-bot","repoforge","ApplyPilot","opportunity-lab"];
 var REPOS = [
  {name:"VYNTHERYX",display:"VYNTHERYX",hero:"flagship",role:"the flagship world",
   desc:"An autonomous AI software-engineering organisation: 25 specialist agents discover problems, generate code, test it, and ship verified commits every day — a self-improving multi-agent ecosystem with a live control centre.",
   feats:["Daily autonomous engineering and 6-hourly global discovery via GitHub Actions","Patch guardrails, per-agent evals, shared memory and test-gated shipping","Groq-first provider gateway, API auth, React control centre, optional app-repo publishing"],
   stack:["TypeScript","Fastify","React","SQLite","Groq API","GitHub Actions","Docker","Render"],
-  lang:"TypeScript",stars:1,forks:2,updated:"2026-12-24",
+  lang:"TypeScript",stars:0,forks:2,updated:"2026-12-24",
   topics:["agent-orchestration","ai-agents","autonomous-ai","multi-agent-system","developer-tools"],
   url:"https://github.com/Gowthamkumar09/VYNTHERYX",home:"https://vyntheryx.onrender.com",archived:0,created:"2026-12-19"},
  {name:"Nexora-control-with-ai-bot",display:"NEXORA",hero:"signal",role:"the signal planet",
@@ -344,7 +344,12 @@ var REPOS = [
   desc:"A stdlib‑only Python library that fetches a page, extracts a simple UI component tree, and emits placeholder code – addressing the WebsiteBench benchmark gap. — Built autonomously by VYNTHERYX",
   feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-24",
   topics:["developer-tool", "html-parser", "python-3-11", "urllib", "vyntheryx-generated"],
-  url:"https://github.com/Gowthamkumar09/websitebench-devtool",home:null,archived:0,created:"2026-12-24",generator:"VYNTHERYX"}
+  url:"https://github.com/Gowthamkumar09/websitebench-devtool",home:null,archived:0,created:"2026-12-24",generator:"VYNTHERYX"},
+ {name:"ai-decision-explainability-sdk",display:"AI DECISION EXPLAINABILITY SDK",role:"new world",
+  desc:"A lightweight, stdlib‑only Python SDK that generates human‑readable explanations for AI decisions, helping developers provide audit‑ready justifications for approvals or declines. — Built autonomously by VYNTHERYX",
+  feats:[],stack:["Python"],lang:"Python",stars:0,forks:0,updated:"2026-12-25",
+  topics:["automation-platform", "python-3-11", "standard-library", "vyntheryx-generated"],
+  url:"https://github.com/Gowthamkumar09/ai-decision-explainability-sdk",home:null,archived:0,created:"2026-12-25",generator:"VYNTHERYX"}
 ];
 const PROFILE="https://github.com/Gowthamkumar09",GH=PROFILE+"/";
 const GROUPS=["Agents and automation","Remote control and security","Products","Labs and experiments"];

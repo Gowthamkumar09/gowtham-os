@@ -4,7 +4,7 @@
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
-44 projects as glowing worlds — every public repository, active and archived.
+45 projects as glowing worlds — every public repository, active and archived.
 Technical wireframe spheres clustered around a glowing profile core. Drag to orbit, scroll to zoom, click any sphere to inspect it.
 Click **VYNTHERYX** and its 25 AI agents orbit around it — click an agent to see what it does.
 
@@ -173,7 +173,7 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 | [spark-http-mesh](https://github.com/Gowthamkumar09/spark-http-mesh) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-18 |
 | [repoforge](https://github.com/Gowthamkumar09/repoforge) | JavaScript | Active · Made by RepoForge | 1 | 2026-12-19 |
 | [expense-pulse-manager](https://github.com/Gowthamkumar09/expense-pulse-manager) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-18 |
-| [VYNTHERYX](https://github.com/Gowthamkumar09/VYNTHERYX) | TypeScript | Active | 1 | 2026-12-24 |
+| [VYNTHERYX](https://github.com/Gowthamkumar09/VYNTHERYX) | TypeScript | Active | 0 | 2026-12-24 |
 | [nexus-multi-agent-watch](https://github.com/Gowthamkumar09/nexus-multi-agent-watch) | JavaScript | Active · Made by RepoForge | 0 | 2026-12-19 |
 | [COLLEGE_COMPLAINTS_BOX](https://github.com/Gowthamkumar09/COLLEGE_COMPLAINTS_BOX) | JavaScript | Active | 0 | 2026-12-20 |
 | [gowtham-os](https://github.com/Gowthamkumar09/gowtham-os) | HTML | Active | 0 | 2026-12-20 |
@@ -194,6 +194,7 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 | [demographic-bias-auditor](https://github.com/Gowthamkumar09/demographic-bias-auditor) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-23 |
 | [free-programming-books](https://github.com/Gowthamkumar09/free-programming-books) | — | Active | 1 | 2026-12-23 |
 | [websitebench-devtool](https://github.com/Gowthamkumar09/websitebench-devtool) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-24 |
+| [ai-decision-explainability-sdk](https://github.com/Gowthamkumar09/ai-decision-explainability-sdk) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-25 |
 | [laptop-control-and-tracking-system](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Python | Archived — old version | 3 | 2026-12-21 |
 | [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed) | HTML | Archived — old version | 0 | 2026-12-21 |
 | [resume-agent](https://github.com/Gowthamkumar09/resume-agent) | Python | Archived — old version | 3 | 2026-12-21 |
