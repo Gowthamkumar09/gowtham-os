@@ -4,7 +4,7 @@
 
 **A 3D space portfolio by [Gowtham Kumar](https://github.com/Gowthamkumar09)**
 
-45 projects as glowing worlds — every public repository, active and archived.
+47 projects as glowing worlds — every public repository, active and archived.
 Technical wireframe spheres clustered around a glowing profile core. Drag to orbit, scroll to zoom, click any sphere to inspect it.
 Click **VYNTHERYX** and its 25 AI agents orbit around it — click an agent to see what it does.
 VYNTHERYX is self-improving: a self-improve engine proposes its own features,
@@ -198,6 +198,8 @@ MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 | [free-programming-books](https://github.com/Gowthamkumar09/free-programming-books) | — | Active | 1 | 2026-12-23 |
 | [websitebench-devtool](https://github.com/Gowthamkumar09/websitebench-devtool) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-24 |
 | [ai-decision-explainability-sdk](https://github.com/Gowthamkumar09/ai-decision-explainability-sdk) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-25 |
+| [worldshop-scene-editing](https://github.com/Gowthamkumar09/worldshop-scene-editing) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-26 |
+| [mo-gepa-prompt-refinement](https://github.com/Gowthamkumar09/mo-gepa-prompt-refinement) | Python | Active · Made by VYNTHERYX | 0 | 2026-12-26 |
 | [laptop-control-and-tracking-system](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Python | Archived — old version | 3 | 2026-12-21 |
 | [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed) | HTML | Archived — old version | 0 | 2026-12-21 |
 | [resume-agent](https://github.com/Gowthamkumar09/resume-agent) | Python | Archived — old version | 3 | 2026-12-21 |
