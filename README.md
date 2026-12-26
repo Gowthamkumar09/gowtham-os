@@ -11,6 +11,40 @@ VYNTHERYX is self-improving: a self-improve engine proposes its own features,
 an ML patch predictor learns from every patch attempt, and Muse Glimmer 1.5
 judges patches before guardrails + tests decide (updated 2026-12-26).
 
+## VYNTHERYX in depth
+
+The flagship world is an autonomous AI software-engineering organisation:
+**25 specialist agents** (Research, Architect, Backend, Frontend, Security,
+Testing, Python, Java, C/C++, Database, DevOps and more) run a daily loop
+on GitHub Actions — so it works even when my laptop and phone are off.
+
+**Daily flow:** open issues queue security-first, global discovery fills
+leftover slots, and 2 of 10 slots are reserved for VYNTHERYX proposing
+features for itself through a quality gate. Codebase memory recalls
+similar past failures, one core agent advises, a smart router picks the
+model inside a free-first provider fallback (Groq → Gemini → OpenRouter
+free → …), then guardrails, a security scanner, the Glimmer judge and
+agent debate + voting (with a security veto) review the patch. Auto
+tests plus the full suite (**149/149 API tests + 26 agent suites**)
+decide: verified patches commit, failures get one repair retry with the
+real error fed back, and anything unfinished is named honestly in the
+daily report. Generated apps become their own repositories only through
+a quality gate — real tests, README claims matching code, runnable
+example, LICENSE — and dedupe stops near-duplicate repos.
+
+**Advanced pack (2026-12-26):** agent debate + voting · codebase
+memory/RAG with failure recall · self-healing CI diagnosis · auto test
+generation · security scanner (secrets/deps/unsafe patterns) · PR
+reviewer agent (drafts only) · Mission Control (goal → plan → tasks) ·
+multi-repo health manager · smart provider router · release-manager
+drafts. The ML patch predictor (gradient boosting + logistic ensemble,
+hashed embeddings) is logging every attempt and trains only at 200+
+real attempts — not trained yet, labelled honestly. The live site is a
+public read-only view; every control stays behind the operator token.
+First external contribution — PR #12, manifest validation by
+@ashishdhillon — merged 2026-12-26. Full depth:
+[VYNTHERYX README](https://github.com/Gowthamkumar09/VYNTHERYX).
+
 **[Live Website](https://gowthamkumar09.github.io/gowtham-os/)** ·
 **[Use This Template](https://github.com/Gowthamkumar09/gowtham-os/generate)** ·
 **[Author Profile](https://github.com/Gowthamkumar09)**
