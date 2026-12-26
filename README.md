@@ -7,6 +7,9 @@
 45 projects as glowing worlds — every public repository, active and archived.
 Technical wireframe spheres clustered around a glowing profile core. Drag to orbit, scroll to zoom, click any sphere to inspect it.
 Click **VYNTHERYX** and its 25 AI agents orbit around it — click an agent to see what it does.
+VYNTHERYX is self-improving: a self-improve engine proposes its own features,
+an ML patch predictor learns from every patch attempt, and Muse Glimmer 1.5
+judges patches before guardrails + tests decide (updated 2026-12-26).
 
 **[Live Website](https://gowthamkumar09.github.io/gowtham-os/)** ·
 **[Use This Template](https://github.com/Gowthamkumar09/gowtham-os/generate)** ·
