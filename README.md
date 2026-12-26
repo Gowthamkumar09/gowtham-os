@@ -25,7 +25,7 @@ similar past failures, one core agent advises, a smart router picks the
 model inside a free-first provider fallback (Groq → Gemini → OpenRouter
 free → …), then guardrails, a security scanner, the Glimmer judge and
 agent debate + voting (with a security veto) review the patch. Auto
-tests plus the full suite (**149/149 API tests + 26 agent suites**)
+tests plus the full suite (**159/159 API tests + 26 agent suites**)
 decide: verified patches commit, failures get one repair retry with the
 real error fed back, and anything unfinished is named honestly in the
 daily report. Generated apps become their own repositories only through
@@ -41,8 +41,14 @@ drafts. The ML patch predictor (gradient boosting + logistic ensemble,
 hashed embeddings) is logging every attempt and trains only at 200+
 real attempts — not trained yet, labelled honestly. The live site is a
 public read-only view; every control stays behind the operator token.
-First external contribution — PR #12, manifest validation by
-@ashishdhillon — merged 2026-12-26. Full depth:
+**Next-level pack (2026-12-26, 19 advanced features total):** multi-round
+agent debate with dissent + security veto · sandbox execution · visual QA
+across mobile/tablet/desktop · dependency upgrade bot with rollback
+contract · issue auto-triage drafts · observability dashboard · fine-tune
+pipeline (not trained yet) · MCP plugins with scoped permissions ·
+demo/social draft generator (approval-gated). First external contribution
+— PR #12, manifest validation by @ashishdhillon — merged 2026-12-26.
+Full depth:
 [VYNTHERYX README](https://github.com/Gowthamkumar09/VYNTHERYX).
 
 **[Live Website](https://gowthamkumar09.github.io/gowtham-os/)** ·
